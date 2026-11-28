@@ -1,13 +1,13 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-11-28T13:08:06+00:00`
+Generated: `2026-11-28T21:46:38+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
 ## Pipeline summary
 
 - Odds files read: **19**
-- Pregame games with at least 4 fresh books: **44**
+- Pregame games with at least 4 fresh books: **53**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **19**
 - Games with verified results supplied: **32**
@@ -51,15 +51,24 @@ Generated: `2026-11-28T13:08:06+00:00`
 | New York Jets @ Miami Dolphins | 2026-11-29T18:00 | 35.05% | 31.73% | -3.325 | FanDuel (+180) | DraftKings (-197) | NO |
 | Baltimore Ravens @ Houston Texans | 2026-11-29T18:00 | 71.83% | 72.69% | +0.859 | DraftKings (-283) | FanDuel (+250) | NO |
 | Atlanta Falcons @ Minnesota Vikings | 2026-11-29T18:00 | 72.41% | 73.28% | +0.869 | FanDuel (-300) | Bovada (+265) | NO |
-| Tennessee Titans @ Jacksonville Jaguars | 2026-11-29T18:00 | 88.35% | 87.77% | -0.577 | BetMGM (-1000) | FanDuel (+730) | NO |
+| Tennessee Titans @ Jacksonville Jaguars | 2026-11-29T18:00 | 88.35% | 87.69% | -0.660 | BetMGM (-1000) | FanDuel (+730) | NO |
 | New York Giants @ Indianapolis Colts | 2026-11-29T18:00 | 25.82% | 30.53% | +4.711 | FanDuel (+290) | DraftKings (-302) | NO |
 | New Orleans Saints @ Cincinnati Bengals | 2026-11-29T18:00 | 82.41% | 81.63% | -0.783 | FanDuel (-590) | DraftKings (+463) | NO |
-| New England Patriots @ Los Angeles Chargers | 2026-11-29T21:05 | 52.48% | 41.24% | -11.244 | DraftKings (-119) | FanDuel (+106) | NO |
-| Washington Commanders @ Arizona Cardinals | 2026-11-29T21:25 | 25.41% | 25.98% | +0.571 | DraftKings (+283) | FanDuel (-350) | NO |
-| Seattle Seahawks @ San Francisco 49ers | 2026-11-29T21:25 | 59.81% | 47.42% | -12.385 | LowVig.ag (-160) | DraftKings (+143) | NO |
-| Las Vegas Raiders @ Cleveland Browns | 2026-11-30T01:20 | 66.09% | 67.04% | +0.955 | DraftKings (-212) | BetRivers (+188) | NO |
+| New England Patriots @ Los Angeles Chargers | 2026-11-29T21:05 | 52.48% | 41.28% | -11.200 | DraftKings (-119) | FanDuel (+106) | NO |
+| Washington Commanders @ Arizona Cardinals | 2026-11-29T21:25 | 25.41% | 26.11% | +0.707 | DraftKings (+283) | FanDuel (-350) | NO |
+| Seattle Seahawks @ San Francisco 49ers | 2026-11-29T21:25 | 59.81% | 47.83% | -11.983 | LowVig.ag (-160) | DraftKings (+143) | NO |
+| Las Vegas Raiders @ Cleveland Browns | 2026-11-30T01:20 | 66.09% | 67.42% | +1.332 | DraftKings (-212) | BetRivers (+188) | NO |
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-12-01T01:15 | 58.30% | 59.71% | +1.409 | BetRivers (-139) | Bovada (+138) | NO |
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | 49.19% | 49.73% | +0.541 | FanDuel (-102) | DraftKings (-108) | NO |
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | 49.19% | 49.57% | +0.380 | FanDuel (-102) | DraftKings (-108) | NO |
+| Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | 58.81% | 58.81% | +0.000 | DraftKings (-153) | FanDuel (+136) | NO |
+| Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | 33.00% | 33.00% | +0.000 | BetRivers (+210) | FanDuel (-230) | NO |
+| Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | 33.95% | 33.95% | +0.000 | DraftKings (+192) | FanDuel (-220) | NO |
+| Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | 32.11% | 32.11% | +0.000 | DraftKings (+211) | BetRivers (-240) | NO |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | 69.28% | 69.28% | +0.000 | DraftKings (-254) | FanDuel (+225) | NO |
+| Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | 39.20% | 39.20% | +0.000 | BetRivers (+148) | DraftKings (-165) | NO |
+| Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | 14.30% | 14.30% | +0.000 | MyBookie.ag (+600) | DraftKings (-790) | NO |
+| Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | 66.98% | 66.98% | +0.000 | FanDuel (-230) | DraftKings (+205) | NO |
+| Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | 70.88% | 70.88% | +0.000 | MyBookie.ag (-265) | FanDuel (+245) | NO |
 
 ## Outcome validation
 
