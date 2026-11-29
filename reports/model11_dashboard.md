@@ -1,6 +1,6 @@
 # Model 11 — Independent Edge Validation
 
-Updated: `2026-11-28T21:46:39.175802+00:00`
+Updated: `2026-11-29T03:04:32.550510+00:00`
 
 > **NO VERIFIED POSITIVE EV. Research-only. No wagering recommendations.**
 

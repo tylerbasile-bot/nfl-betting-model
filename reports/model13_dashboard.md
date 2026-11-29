@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-11-28T21:46:39.309861+00:00`
+Updated: `2026-11-29T03:04:32.629567+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **17**
+- New frozen candidate observations: **1**
+- Total locked observations: **18**
 - With near-kickoff reference: **6**
 - With same-book near-kickoff price: **6**
 - With verified finals: **12**
@@ -33,6 +33,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Tennessee Titans @ Jacksonville Jaguars | AWAY | FanDuel (+750) | 12.09% | +2.75% | 10.01% | -14.90% | — | — | PENDING |
 | New York Giants @ Indianapolis Colts | HOME | FanDuel (+270) | 27.59% | +2.07% | 26.37% | -2.43% | — | — | PENDING |
 | New Orleans Saints @ Cincinnati Bengals | AWAY | DraftKings (+472) | 18.03% | +3.15% | 15.95% | -8.79% | — | — | PENDING |
+| Las Vegas Raiders @ Cleveland Browns | AWAY | DraftKings (+234) | 30.76% | +2.75% | 29.58% | -1.19% | — | — | PENDING |
 
 ## Outcome evaluation
 
