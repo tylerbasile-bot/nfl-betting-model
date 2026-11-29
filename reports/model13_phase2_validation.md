@@ -1,14 +1,14 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-11-29T17:09:15.586019+00:00`
+Generated UTC: `2026-11-29T21:48:14.771484+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
 ## 1. Sample accrual (no forced picks)
 
 - Frozen prospective selections: **18/100** (planning target, not a sufficient statistical sample guarantee).
-- Independently verified results: **12**.
-- Games with kickoff reached: **12**; games not yet kicked off: **6**.
+- Independently verified results: **17**.
+- Games with kickoff reached: **17**; games not yet kicked off: **1**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
 ## 2. Market validation coverage
@@ -17,7 +17,7 @@ Generated UTC: `2026-11-29T17:09:15.586019+00:00`
 - Later selected-book quotes: **18/18**.
 - Near-kickoff (<=3h) five-book references: **11/18**.
 - Near-kickoff selected-book quotes: **11/18**.
-- Matured games missing a near-kickoff market quote: **6/12**.
+- Matured games missing a near-kickoff market quote: **6/17**.
 - Observed near-kickoff market shift mean: **-0.222 percentage points** (n=11).
 - Observed same-book near-kickoff implied-price shift mean: **+1.393 percentage points** (n=11).
 - These measures are market-price movement proxies, **not** certified closing-line value.
@@ -39,11 +39,11 @@ personal financial data, or identifying screenshots in the repository.
 
 ## 4. Probability calibration, selected-side reference only
 
-- Mean predicted selected-side win probability (other-book no-vig median): **20.97%**.
-- Actual selected-side win rate: **16.67%**.
-- Selected-side Brier score: **0.11092**.
-- Selected-side log loss: **0.37490**.
-- Calibration gap (actual minus reference mean): **-4.30%**.
+- Mean predicted selected-side win probability (other-book no-vig median): **21.42%**.
+- Actual selected-side win rate: **11.76%**.
+- Selected-side Brier score: **0.09435**.
+- Selected-side log loss: **0.34049**.
+- Calibration gap (actual minus reference mean): **-9.65%**.
 - **Insufficient observations for meaningful calibration reliability bins; do not infer model validity.**
 
 ### Interpretation requirements
@@ -57,7 +57,7 @@ personal financial data, or identifying screenshots in the repository.
 ## 5. Data-quality / pending work
 
 - Candidates with audit warnings: **0**.
-- Candidates awaiting verified finals: **6**.
+- Candidates awaiting verified finals: **1**.
 - Candidates missing near-kickoff market observations: **7**.
 - Candidates without independent execution confirmation: **18**.
 

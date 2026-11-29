@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-11-29T17:09:15.442681+00:00`
+Updated: `2026-11-29T21:48:14.695497+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -11,7 +11,7 @@ Updated: `2026-11-29T17:09:15.442681+00:00`
 - With later selected-sportsbook observation: **18**
 - With five-book observation within 3h of kickoff: **11**
 - With selected-sportsbook observation within 3h of kickoff: **11**
-- With independently verified final outcomes: **12**
+- With independently verified final outcomes: **17**
 
 ## Frozen selections and follow-up
 
@@ -29,18 +29,18 @@ Updated: `2026-11-29T17:09:15.442681+00:00`
 | New York Jets @ Los Angeles Chargers | AWAY · BetRivers | 150 | -2.034 pp | -2.034 pp | +1.667 pp | WIN |
 | Las Vegas Raiders @ Denver Broncos | AWAY · FanDuel | 430 | -3.417 pp | -3.417 pp | -1.627 pp | LOSS |
 | Philadelphia Eagles @ Dallas Cowboys | AWAY · BetMGM | 375 | -0.919 pp | — | — | WIN |
-| Baltimore Ravens @ Houston Texans | AWAY · BetRivers | 275 | +0.993 pp | +0.993 pp | +2.319 pp | PENDING |
-| Atlanta Falcons @ Minnesota Vikings | AWAY · DraftKings | 276 | +0.000 pp | +0.000 pp | +1.494 pp | PENDING |
-| Tennessee Titans @ Jacksonville Jaguars | AWAY · FanDuel | 750 | +0.566 pp | +0.566 pp | +0.735 pp | PENDING |
-| New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | PENDING |
-| New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | PENDING |
-| Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.349 pp | — | — | PENDING |
+| Baltimore Ravens @ Houston Texans | AWAY · BetRivers | 275 | +0.993 pp | +0.993 pp | +2.319 pp | LOSS |
+| Atlanta Falcons @ Minnesota Vikings | AWAY · DraftKings | 276 | +0.000 pp | +0.000 pp | +1.494 pp | LOSS |
+| Tennessee Titans @ Jacksonville Jaguars | AWAY · FanDuel | 750 | +0.566 pp | +0.566 pp | +0.735 pp | LOSS |
+| New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | LOSS |
+| New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | LOSS |
+| Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **12**, wins: **2**
-- Flat-one-unit hypothetical profit: **-4.750 units**
-- Flat-one-unit ROI on verified finals only: **-39.58%**
+- Settled selections: **17**, wins: **2**
+- Flat-one-unit hypothetical profit: **-9.750 units**
+- Flat-one-unit ROI on verified finals only: **-57.35%**
 
 ## Audit rules and limitations
 

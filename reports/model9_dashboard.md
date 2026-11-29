@@ -1,6 +1,6 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-11-29T17:09:14+00:00`
+Generated: `2026-11-29T21:48:14+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
@@ -10,7 +10,7 @@ Generated: `2026-11-29T17:09:14+00:00`
 - Pregame games with at least 4 fresh books: **54**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **25**
-- Games with verified results supplied: **32**
+- Games with verified results supplied: **38**
 
 ## Pregame baseline and movement
 
@@ -57,9 +57,9 @@ Generated: `2026-11-29T17:09:14+00:00`
 | New England Patriots @ Los Angeles Chargers | 2026-11-29T21:05 | 52.48% | 38.94% | -13.538 | DraftKings (-119) | FanDuel (+106) | NO |
 | Washington Commanders @ Arizona Cardinals | 2026-11-29T21:25 | 25.41% | 27.31% | +1.905 | DraftKings (+283) | FanDuel (-350) | NO |
 | Seattle Seahawks @ San Francisco 49ers | 2026-11-29T21:25 | 59.81% | 47.83% | -11.983 | LowVig.ag (-160) | DraftKings (+143) | NO |
-| Las Vegas Raiders @ Cleveland Browns | 2026-11-30T01:20 | 66.09% | 68.89% | +2.800 | DraftKings (-212) | BetRivers (+188) | NO |
-| Carolina Panthers @ Tampa Bay Buccaneers | 2026-12-01T01:15 | 58.30% | 60.86% | +2.556 | BetRivers (-139) | Bovada (+138) | NO |
-| Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | 49.19% | 47.58% | -1.613 | FanDuel (-102) | DraftKings (-108) | NO |
+| Las Vegas Raiders @ Cleveland Browns | 2026-11-30T01:20 | 66.09% | 68.68% | +2.592 | DraftKings (-212) | BetRivers (+188) | NO |
+| Carolina Panthers @ Tampa Bay Buccaneers | 2026-12-01T01:15 | 58.30% | 60.92% | +2.624 | BetRivers (-139) | Bovada (+138) | NO |
+| Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | 49.19% | 47.67% | -1.518 | FanDuel (-102) | DraftKings (-108) | NO |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | 58.81% | 58.81% | +0.000 | DraftKings (-153) | FanDuel (+136) | NO |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | 33.00% | 32.99% | -0.014 | BetRivers (+210) | FanDuel (-230) | NO |
 | Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | 33.95% | 33.95% | +0.000 | DraftKings (+192) | FanDuel (-220) | NO |
@@ -73,10 +73,10 @@ Generated: `2026-11-29T17:09:14+00:00`
 
 ## Outcome validation
 
-- Evaluated games: **32**
-- Market baseline Brier score: **0.2082** (lower is better)
-- Market baseline log loss: **0.5981** (lower is better)
-- Market baseline winner accuracy: **65.6%**
+- Evaluated games: **38**
+- Market baseline Brier score: **0.1856** (lower is better)
+- Market baseline log loss: **0.5484** (lower is better)
+- Market baseline winner accuracy: **71.1%**
 
 This is a market baseline, **not** an independently trained predictive model.
 

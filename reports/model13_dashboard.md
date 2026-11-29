@@ -1,6 +1,6 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-11-29T17:09:15.151172+00:00`
+Updated: `2026-11-29T21:48:14.310020+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
@@ -8,7 +8,7 @@ Updated: `2026-11-29T17:09:15.151172+00:00`
 - Total locked observations: **18**
 - With near-kickoff reference: **11**
 - With same-book near-kickoff price: **11**
-- With verified finals: **12**
+- With verified finals: **17**
 
 ## Precommitted selection rule
 
@@ -28,16 +28,16 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New York Jets @ Los Angeles Chargers | AWAY | BetRivers (+150) | 40.98% | +2.45% | 40.36% | +0.91% | -2.034 pp | +1.667 pp | VERIFIED_FINAL |
 | Las Vegas Raiders @ Denver Broncos | AWAY | FanDuel (+430) | 19.55% | +3.60% | 17.44% | -7.58% | -3.417 pp | -1.627 pp | VERIFIED_FINAL |
 | Philadelphia Eagles @ Dallas Cowboys | AWAY | BetMGM (+375) | 22.28% | +5.82% | 20.39% | -3.17% | — | — | VERIFIED_FINAL |
-| Baltimore Ravens @ Houston Texans | AWAY | BetRivers (+275) | 27.56% | +3.36% | 26.20% | -1.74% | +0.993 pp | +2.319 pp | PENDING |
-| Atlanta Falcons @ Minnesota Vikings | AWAY | DraftKings (+276) | 27.14% | +2.06% | 25.83% | -2.90% | +0.000 pp | +1.494 pp | PENDING |
-| Tennessee Titans @ Jacksonville Jaguars | AWAY | FanDuel (+750) | 12.09% | +2.75% | 10.01% | -14.90% | +0.566 pp | +0.735 pp | PENDING |
-| New York Giants @ Indianapolis Colts | HOME | FanDuel (+270) | 27.59% | +2.07% | 26.37% | -2.43% | +6.049 pp | +7.456 pp | PENDING |
-| New Orleans Saints @ Cincinnati Bengals | AWAY | DraftKings (+472) | 18.03% | +3.15% | 15.95% | -8.79% | +1.967 pp | +2.843 pp | PENDING |
+| Baltimore Ravens @ Houston Texans | AWAY | BetRivers (+275) | 27.56% | +3.36% | 26.20% | -1.74% | +0.993 pp | +2.319 pp | VERIFIED_FINAL |
+| Atlanta Falcons @ Minnesota Vikings | AWAY | DraftKings (+276) | 27.14% | +2.06% | 25.83% | -2.90% | +0.000 pp | +1.494 pp | VERIFIED_FINAL |
+| Tennessee Titans @ Jacksonville Jaguars | AWAY | FanDuel (+750) | 12.09% | +2.75% | 10.01% | -14.90% | +0.566 pp | +0.735 pp | VERIFIED_FINAL |
+| New York Giants @ Indianapolis Colts | HOME | FanDuel (+270) | 27.59% | +2.07% | 26.37% | -2.43% | +6.049 pp | +7.456 pp | VERIFIED_FINAL |
+| New Orleans Saints @ Cincinnati Bengals | AWAY | DraftKings (+472) | 18.03% | +3.15% | 15.95% | -8.79% | +1.967 pp | +2.843 pp | VERIFIED_FINAL |
 | Las Vegas Raiders @ Cleveland Browns | AWAY | DraftKings (+234) | 30.76% | +2.75% | 29.58% | -1.19% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-39.58%** over 12 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-57.35%** over 17 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 
