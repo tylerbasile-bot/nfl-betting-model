@@ -1,14 +1,14 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-11-29T03:04:32.784223+00:00`
+Updated: `2026-11-29T13:28:32.994072+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
 - Frozen prospective selections: **18**
-- With any later five-book fresh market observation: **17**
-- With later selected-sportsbook observation: **17**
+- With any later five-book fresh market observation: **18**
+- With later selected-sportsbook observation: **18**
 - With five-book observation within 3h of kickoff: **6**
 - With selected-sportsbook observation within 3h of kickoff: **6**
 - With independently verified final outcomes: **12**
@@ -29,12 +29,12 @@ Updated: `2026-11-29T03:04:32.784223+00:00`
 | New York Jets @ Los Angeles Chargers | AWAY · BetRivers | 150 | -2.034 pp | -2.034 pp | +1.667 pp | WIN |
 | Las Vegas Raiders @ Denver Broncos | AWAY · FanDuel | 430 | -3.417 pp | -3.417 pp | -1.627 pp | LOSS |
 | Philadelphia Eagles @ Dallas Cowboys | AWAY · BetMGM | 375 | -0.919 pp | — | — | WIN |
-| Baltimore Ravens @ Houston Texans | AWAY · BetRivers | 275 | -0.227 pp | — | — | PENDING |
-| Atlanta Falcons @ Minnesota Vikings | AWAY · DraftKings | 276 | +0.204 pp | — | — | PENDING |
-| Tennessee Titans @ Jacksonville Jaguars | AWAY · FanDuel | 750 | +0.556 pp | — | — | PENDING |
-| New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +3.524 pp | — | — | PENDING |
-| New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +0.415 pp | — | — | PENDING |
-| Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | — | — | — | PENDING |
+| Baltimore Ravens @ Houston Texans | AWAY · BetRivers | 275 | +0.313 pp | — | — | PENDING |
+| Atlanta Falcons @ Minnesota Vikings | AWAY · DraftKings | 276 | +0.418 pp | — | — | PENDING |
+| Tennessee Titans @ Jacksonville Jaguars | AWAY · FanDuel | 750 | +0.341 pp | — | — | PENDING |
+| New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +4.000 pp | — | — | PENDING |
+| New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +0.342 pp | — | — | PENDING |
+| Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | -0.228 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
