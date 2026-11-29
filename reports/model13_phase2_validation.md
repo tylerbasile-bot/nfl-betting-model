@@ -1,6 +1,6 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-11-29T13:28:33.104360+00:00`
+Generated UTC: `2026-11-29T17:09:15.586019+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
@@ -15,11 +15,11 @@ Generated UTC: `2026-11-29T13:28:33.104360+00:00`
 
 - Later five-book market references: **18/18**.
 - Later selected-book quotes: **18/18**.
-- Near-kickoff (<=3h) five-book references: **6/18**.
-- Near-kickoff selected-book quotes: **6/18**.
+- Near-kickoff (<=3h) five-book references: **11/18**.
+- Near-kickoff selected-book quotes: **11/18**.
 - Matured games missing a near-kickoff market quote: **6/12**.
-- Observed near-kickoff market shift mean: **-2.003 percentage points** (n=6).
-- Observed same-book near-kickoff implied-price shift mean: **+0.080 percentage points** (n=6).
+- Observed near-kickoff market shift mean: **-0.222 percentage points** (n=11).
+- Observed same-book near-kickoff implied-price shift mean: **+1.393 percentage points** (n=11).
 - These measures are market-price movement proxies, **not** certified closing-line value.
 
 ## 3. Execution/availability evidence
@@ -58,7 +58,7 @@ personal financial data, or identifying screenshots in the repository.
 
 - Candidates with audit warnings: **0**.
 - Candidates awaiting verified finals: **6**.
-- Candidates missing near-kickoff market observations: **12**.
+- Candidates missing near-kickoff market observations: **7**.
 - Candidates without independent execution confirmation: **18**.
 
 The live Model 13 selection rule remains unchanged. Do not use this dashboard as a wagering signal.
