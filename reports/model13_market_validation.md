@@ -1,12 +1,12 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-11-29T21:48:14.695497+00:00`
+Updated: `2026-11-30T03:29:57.476988+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **18**
+- Frozen prospective selections: **21**
 - With any later five-book fresh market observation: **18**
 - With later selected-sportsbook observation: **18**
 - With five-book observation within 3h of kickoff: **11**
@@ -35,6 +35,9 @@ Updated: `2026-11-29T21:48:14.695497+00:00`
 | New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | LOSS |
 | New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | LOSS |
 | Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | PENDING |
+| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | — | — | — | PENDING |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | — | — | — | PENDING |
+| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | — | — | — | PENDING |
 
 ## Descriptive paper outcomes
 

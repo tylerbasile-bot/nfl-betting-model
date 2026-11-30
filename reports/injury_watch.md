@@ -1,10 +1,10 @@
 # QB & Offensive-Line Injury Watch
 
-Generated: `2026-11-29T21:48:13.332134+00:00`
+Generated: `2026-11-30T03:29:56.080706+00:00`
 
 > Observation-only. No starter classification, game-day availability prediction, or positive-EV signal.
 
-- Snapshot file: `data/injury_observations/2026-11-29.csv`
+- Snapshot file: `data/injury_observations/2026-11-30.csv`
 - QB/OL injury-report rows recorded: **732**
 
 The source may include prior weeks; below is only the largest observed week in the dataset, not automatically the current week's confirmed report.

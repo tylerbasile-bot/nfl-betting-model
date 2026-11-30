@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-11-29T21:48:14.310020+00:00`
+Updated: `2026-11-30T03:29:56.953851+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **18**
+- New frozen candidate observations: **3**
+- Total locked observations: **21**
 - With near-kickoff reference: **11**
 - With same-book near-kickoff price: **11**
 - With verified finals: **17**
@@ -34,6 +34,9 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New York Giants @ Indianapolis Colts | HOME | FanDuel (+270) | 27.59% | +2.07% | 26.37% | -2.43% | +6.049 pp | +7.456 pp | VERIFIED_FINAL |
 | New Orleans Saints @ Cincinnati Bengals | AWAY | DraftKings (+472) | 18.03% | +3.15% | 15.95% | -8.79% | +1.967 pp | +2.843 pp | VERIFIED_FINAL |
 | Las Vegas Raiders @ Cleveland Browns | AWAY | DraftKings (+234) | 30.76% | +2.75% | 29.58% | -1.19% | — | — | PENDING |
+| San Francisco 49ers @ New York Giants | HOME | FanDuel (+250) | 29.59% | +3.56% | 28.40% | -0.61% | — | — | PENDING |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY | FanDuel (+275) | 27.44% | +2.89% | 25.90% | -2.89% | — | — | PENDING |
+| Buffalo Bills @ New England Patriots | HOME | BetRivers (+500) | 17.42% | +4.51% | 15.10% | -9.40% | — | — | PENDING |
 
 ## Outcome evaluation
 
