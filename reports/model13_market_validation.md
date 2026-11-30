@@ -1,17 +1,17 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-11-30T03:29:57.476988+00:00`
+Updated: `2026-11-30T15:36:02.415136+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **21**
-- With any later five-book fresh market observation: **18**
-- With later selected-sportsbook observation: **18**
+- Frozen prospective selections: **23**
+- With any later five-book fresh market observation: **21**
+- With later selected-sportsbook observation: **21**
 - With five-book observation within 3h of kickoff: **11**
 - With selected-sportsbook observation within 3h of kickoff: **11**
-- With independently verified final outcomes: **17**
+- With independently verified final outcomes: **18**
 
 ## Frozen selections and follow-up
 
@@ -34,16 +34,18 @@ Updated: `2026-11-30T03:29:57.476988+00:00`
 | Tennessee Titans @ Jacksonville Jaguars | AWAY · FanDuel | 750 | +0.566 pp | +0.566 pp | +0.735 pp | LOSS |
 | New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | LOSS |
 | New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | LOSS |
-| Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | PENDING |
-| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | — | — | — | PENDING |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | — | — | — | PENDING |
-| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | — | — | — | PENDING |
+| Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | WIN |
+| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | — | — | — | PENDING |
+| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | +0.945 pp | — | — | PENDING |
+| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | — | — | — | PENDING |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | -1.459 pp | — | — | PENDING |
+| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +0.956 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **17**, wins: **2**
-- Flat-one-unit hypothetical profit: **-9.750 units**
-- Flat-one-unit ROI on verified finals only: **-57.35%**
+- Settled selections: **18**, wins: **3**
+- Flat-one-unit hypothetical profit: **-7.410 units**
+- Flat-one-unit ROI on verified finals only: **-41.17%**
 
 ## Audit rules and limitations
 
