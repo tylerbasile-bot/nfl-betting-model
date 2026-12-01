@@ -500,12 +500,21 @@ Outputs in `MyDrive/NFL_Betting_Data/historical_matchups/`:
 `model14_market_plus_epa_predictions.csv` and
 `model14_market_plus_epa_report.md`.
 [Model 14 methodology](docs/model14_historical_market_plus_epa.md).
+[Historical Model 14 scorecard](reports/model14_historical_closing_market.md).
 
 **Essential timing caveat:** nflverse historical **closing** moneylines were
 not known at early-week selection time and cannot support a true live
 or historical *executable-bet* inference. A lower historical Brier
 or log loss does not establish an EV or ROI edge. No changes are made to
 frozen live prospective Model 13 selections.
+
+The separate [Model 14 prospective pre-kickoff comparison](docs/model14_pregame_forward_test.md)
+freezes probability forecasts from timestamped pregame snapshots and later
+scores them against the same-snapshot market baseline. It first validates
+Model 13's existing result records, keeps frozen forecast rows append-only,
+and does not emit wager picks or ROI claims. Historical Model 14 scores and
+prospective early-price results must remain separate because the historical
+training prices are nflverse closings.
 
 ## Stats Model — Football efficiency + market odds
 
