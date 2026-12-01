@@ -1,14 +1,14 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-11-30T15:36:02.415136+00:00`
+Updated: `2026-12-01T06:57:06.271137+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
 - Frozen prospective selections: **23**
-- With any later five-book fresh market observation: **21**
-- With later selected-sportsbook observation: **21**
+- With any later five-book fresh market observation: **23**
+- With later selected-sportsbook observation: **23**
 - With five-book observation within 3h of kickoff: **11**
 - With selected-sportsbook observation within 3h of kickoff: **11**
 - With independently verified final outcomes: **18**
@@ -35,11 +35,11 @@ Updated: `2026-11-30T15:36:02.415136+00:00`
 | New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | LOSS |
 | New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | LOSS |
 | Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | WIN |
-| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | — | — | — | PENDING |
-| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | +0.945 pp | — | — | PENDING |
-| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | — | — | — | PENDING |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | -1.459 pp | — | — | PENDING |
-| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +0.956 pp | — | — | PENDING |
+| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | -0.813 pp | — | — | PENDING |
+| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | +0.070 pp | — | — | PENDING |
+| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | -0.461 pp | — | — | PENDING |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | -2.156 pp | — | — | PENDING |
+| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.033 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
