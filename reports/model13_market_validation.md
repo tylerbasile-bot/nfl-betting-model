@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-04T06:51:45.823456+00:00`
+Updated: `2026-12-04T17:04:07.385972+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -35,13 +35,13 @@ Updated: `2026-12-04T06:51:45.823456+00:00`
 | New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | LOSS |
 | New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | LOSS |
 | Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | WIN |
-| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | -2.057 pp | — | — | PENDING |
+| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | -1.739 pp | — | — | PENDING |
 | San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | -2.003 pp | — | — | PENDING |
-| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | +4.083 pp | — | — | PENDING |
+| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | +3.565 pp | — | — | PENDING |
 | Cincinnati Bengals @ Cleveland Browns | HOME · FanDuel | 310 | -0.719 pp | — | — | PENDING |
-| Detroit Lions @ Atlanta Falcons | HOME · BetRivers | 235 | +0.860 pp | — | — | PENDING |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | +1.086 pp | — | — | PENDING |
-| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +2.998 pp | — | — | PENDING |
+| Detroit Lions @ Atlanta Falcons | HOME · BetRivers | 235 | +0.644 pp | — | — | PENDING |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | +0.523 pp | — | — | PENDING |
+| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.093 pp | — | — | PENDING |
 | Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +0.000 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
