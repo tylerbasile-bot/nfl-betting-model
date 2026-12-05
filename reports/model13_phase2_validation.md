@@ -1,6 +1,6 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-05T01:01:56.969714+00:00`
+Generated UTC: `2026-12-05T10:50:28.475578+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
@@ -13,8 +13,8 @@ Generated UTC: `2026-12-05T01:01:56.969714+00:00`
 
 ## 2. Market validation coverage
 
-- Later five-book market references: **26/27**.
-- Later selected-book quotes: **26/27**.
+- Later five-book market references: **27/27**.
+- Later selected-book quotes: **27/27**.
 - Near-kickoff (<=3h) five-book references: **11/27**.
 - Near-kickoff selected-book quotes: **11/27**.
 - Matured games missing a near-kickoff market quote: **7/18**.
