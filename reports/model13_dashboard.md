@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-04T17:04:07.215877+00:00`
+Updated: `2026-12-05T01:01:56.523447+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **26**
+- New frozen candidate observations: **1**
+- Total locked observations: **27**
 - With near-kickoff reference: **11**
 - With same-book near-kickoff price: **11**
 - With verified finals: **18**
@@ -41,6 +41,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Detroit Lions @ Atlanta Falcons | HOME | BetRivers (+235) | 31.22% | +4.57% | 30.12% | +0.90% | — | — | PENDING |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY | FanDuel (+275) | 27.44% | +2.89% | 25.90% | -2.89% | — | — | PENDING |
 | Buffalo Bills @ New England Patriots | HOME | BetRivers (+500) | 17.42% | +4.51% | 15.10% | -9.40% | — | — | PENDING |
+| Carolina Panthers @ Minnesota Vikings | AWAY | BetRivers (+285) | 26.89% | +3.54% | 25.47% | -1.93% | — | — | PENDING |
 | Dallas Cowboys @ Seattle Seahawks | AWAY | FanDuel (+265) | 28.20% | +2.91% | 26.86% | -1.96% | — | — | PENDING |
 
 ## Outcome evaluation
