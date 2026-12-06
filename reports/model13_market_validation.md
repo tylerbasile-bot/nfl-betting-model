@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-06T13:37:04.032177+00:00`
+Updated: `2026-12-06T17:26:33.051585+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -9,8 +9,8 @@ Updated: `2026-12-06T13:37:04.032177+00:00`
 - Frozen prospective selections: **27**
 - With any later five-book fresh market observation: **27**
 - With later selected-sportsbook observation: **27**
-- With five-book observation within 3h of kickoff: **11**
-- With selected-sportsbook observation within 3h of kickoff: **11**
+- With five-book observation within 3h of kickoff: **17**
+- With selected-sportsbook observation within 3h of kickoff: **17**
 - With independently verified final outcomes: **18**
 
 ## Frozen selections and follow-up
@@ -35,15 +35,15 @@ Updated: `2026-12-06T13:37:04.032177+00:00`
 | New York Giants @ Indianapolis Colts | HOME · FanDuel | 270 | +6.049 pp | +6.049 pp | +7.456 pp | LOSS |
 | New Orleans Saints @ Cincinnati Bengals | AWAY · DraftKings | 472 | +1.967 pp | +1.967 pp | +2.843 pp | LOSS |
 | Las Vegas Raiders @ Cleveland Browns | AWAY · DraftKings | 234 | +0.557 pp | — | — | WIN |
-| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | -2.841 pp | — | — | PENDING |
-| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | -4.864 pp | — | — | PENDING |
-| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | +3.736 pp | — | — | PENDING |
-| Cincinnati Bengals @ Cleveland Browns | HOME · FanDuel | 310 | -0.969 pp | — | — | PENDING |
-| Detroit Lions @ Atlanta Falcons | HOME · BetRivers | 235 | -3.341 pp | — | — | PENDING |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | +1.361 pp | — | — | PENDING |
-| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.756 pp | — | — | PENDING |
-| Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | -0.162 pp | — | — | PENDING |
-| Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | -1.818 pp | — | — | PENDING |
+| Miami Dolphins @ Denver Broncos | AWAY · FanDuel | 900 | -2.830 pp | -2.830 pp | -2.308 pp | PENDING |
+| San Francisco 49ers @ New York Giants | HOME · FanDuel | 250 | -4.719 pp | -4.719 pp | -2.930 pp | PENDING |
+| Washington Commanders @ Tennessee Titans | HOME · FanDuel | 240 | +4.175 pp | +4.175 pp | +7.353 pp | PENDING |
+| Cincinnati Bengals @ Cleveland Browns | HOME · FanDuel | 310 | +0.613 pp | +0.613 pp | +2.637 pp | PENDING |
+| Detroit Lions @ Atlanta Falcons | HOME · BetRivers | 235 | -3.832 pp | -3.832 pp | -2.073 pp | PENDING |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | +0.818 pp | +0.818 pp | +2.745 pp | PENDING |
+| Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.941 pp | — | — | PENDING |
+| Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | +0.417 pp | — | — | PENDING |
+| Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | -1.711 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
