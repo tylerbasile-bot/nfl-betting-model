@@ -1,6 +1,6 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-06T17:26:32.859248+00:00`
+Updated: `2026-12-06T21:55:35.080280+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
@@ -8,7 +8,7 @@ Updated: `2026-12-06T17:26:32.859248+00:00`
 - Total locked observations: **27**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
-- With verified finals: **18**
+- With verified finals: **23**
 
 ## Precommitted selection rule
 
@@ -35,18 +35,18 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New Orleans Saints @ Cincinnati Bengals | AWAY | DraftKings (+472) | 18.03% | +3.15% | 15.95% | -8.79% | +1.967 pp | +2.843 pp | VERIFIED_FINAL |
 | Las Vegas Raiders @ Cleveland Browns | AWAY | DraftKings (+234) | 30.76% | +2.75% | 29.58% | -1.19% | — | — | VERIFIED_FINAL |
 | Miami Dolphins @ Denver Broncos | AWAY | FanDuel (+900) | 11.26% | +12.57% | 8.71% | -12.93% | -2.830 pp | -2.308 pp | PENDING |
-| San Francisco 49ers @ New York Giants | HOME | FanDuel (+250) | 29.59% | +3.56% | 28.40% | -0.61% | -4.719 pp | -2.930 pp | PENDING |
-| Washington Commanders @ Tennessee Titans | HOME | FanDuel (+240) | 31.11% | +5.78% | 30.06% | +2.19% | +4.175 pp | +7.353 pp | PENDING |
-| Cincinnati Bengals @ Cleveland Browns | HOME | FanDuel (+310) | 25.69% | +5.35% | 24.17% | -0.91% | +0.613 pp | +2.637 pp | PENDING |
-| Detroit Lions @ Atlanta Falcons | HOME | BetRivers (+235) | 31.22% | +4.57% | 30.12% | +0.90% | -3.832 pp | -2.073 pp | PENDING |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY | FanDuel (+275) | 27.44% | +2.89% | 25.90% | -2.89% | +0.818 pp | +2.745 pp | PENDING |
+| San Francisco 49ers @ New York Giants | HOME | FanDuel (+250) | 29.59% | +3.56% | 28.40% | -0.61% | -4.719 pp | -2.930 pp | VERIFIED_FINAL |
+| Washington Commanders @ Tennessee Titans | HOME | FanDuel (+240) | 31.11% | +5.78% | 30.06% | +2.19% | +4.175 pp | +7.353 pp | VERIFIED_FINAL |
+| Cincinnati Bengals @ Cleveland Browns | HOME | FanDuel (+310) | 25.69% | +5.35% | 24.17% | -0.91% | +0.613 pp | +2.637 pp | VERIFIED_FINAL |
+| Detroit Lions @ Atlanta Falcons | HOME | BetRivers (+235) | 31.22% | +4.57% | 30.12% | +0.90% | -3.832 pp | -2.073 pp | VERIFIED_FINAL |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY | FanDuel (+275) | 27.44% | +2.89% | 25.90% | -2.89% | +0.818 pp | +2.745 pp | VERIFIED_FINAL |
 | Buffalo Bills @ New England Patriots | HOME | BetRivers (+500) | 17.42% | +4.51% | 15.10% | -9.40% | — | — | PENDING |
 | Carolina Panthers @ Minnesota Vikings | AWAY | BetRivers (+285) | 26.89% | +3.54% | 25.47% | -1.93% | — | — | PENDING |
 | Dallas Cowboys @ Seattle Seahawks | AWAY | FanDuel (+265) | 28.20% | +2.91% | 26.86% | -1.96% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-41.17%** over 18 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-21.35%** over 23 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 

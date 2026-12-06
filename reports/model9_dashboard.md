@@ -1,6 +1,6 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-06T17:26:32+00:00`
+Generated: `2026-12-06T21:55:34+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
@@ -10,7 +10,7 @@ Generated: `2026-12-06T17:26:32+00:00`
 - Pregame games with at least 4 fresh books: **57**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **33**
-- Games with verified results supplied: **44**
+- Games with verified results supplied: **51**
 
 ## Pregame baseline and movement
 
@@ -71,15 +71,15 @@ Generated: `2026-12-06T17:26:32+00:00`
 | Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | 39.20% | 34.68% | -4.523 | BetRivers (+148) | DraftKings (-165) | NO |
 | Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | 14.30% | 21.36% | +7.061 | MyBookie.ag (+600) | DraftKings (-790) | NO |
 | Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | 66.98% | 72.69% | +5.713 | FanDuel (-230) | DraftKings (+205) | NO |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-07T01:20 | 40.54% | 45.61% | +5.065 | BetRivers (+143) | FanDuel (-156) | NO |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-07T01:20 | 40.54% | 45.53% | +4.983 | BetRivers (+143) | FanDuel (-156) | NO |
 | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | 70.88% | 73.52% | +2.635 | MyBookie.ag (-265) | FanDuel (+245) | NO |
 
 ## Outcome validation
 
-- Evaluated games: **44**
-- Market baseline Brier score: **0.1948** (lower is better)
-- Market baseline log loss: **0.5687** (lower is better)
-- Market baseline winner accuracy: **68.2%**
+- Evaluated games: **51**
+- Market baseline Brier score: **0.1972** (lower is better)
+- Market baseline log loss: **0.5750** (lower is better)
+- Market baseline winner accuracy: **68.6%**
 
 This is a market baseline, **not** an independently trained predictive model.
 
