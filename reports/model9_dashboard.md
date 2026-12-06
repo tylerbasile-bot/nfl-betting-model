@@ -1,12 +1,12 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-05T20:37:06+00:00`
+Generated: `2026-12-06T03:17:45+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
 ## Pipeline summary
 
-- Odds files read: **26**
+- Odds files read: **27**
 - Pregame games with at least 4 fresh books: **57**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **25**
@@ -60,18 +60,18 @@ Generated: `2026-12-05T20:37:06+00:00`
 | Las Vegas Raiders @ Cleveland Browns | 2026-11-30T01:20 | 66.09% | 68.68% | +2.592 | DraftKings (-212) | BetRivers (+188) | NO |
 | Carolina Panthers @ Tampa Bay Buccaneers | 2026-12-01T01:15 | 58.30% | 62.79% | +4.494 | BetRivers (-139) | Bovada (+138) | NO |
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | 49.19% | 46.75% | -2.437 | FanDuel (-102) | DraftKings (-108) | NO |
-| Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | 58.81% | 59.96% | +1.151 | DraftKings (-153) | FanDuel (+136) | NO |
+| Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | 58.81% | 60.42% | +1.609 | DraftKings (-153) | FanDuel (+136) | NO |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | 33.00% | 29.56% | -3.443 | BetRivers (+210) | FanDuel (-230) | NO |
-| Miami Dolphins @ Denver Broncos | 2026-12-06T18:00 | 89.96% | 91.54% | +1.580 | BetMGM (-1200) | FanDuel (+870) | NO |
-| San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | 29.24% | 25.73% | -3.505 | FanDuel (+250) | DraftKings (-269) | NO |
-| Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | 33.95% | 35.35% | +1.402 | DraftKings (+192) | FanDuel (-220) | NO |
-| Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | 32.11% | 25.22% | -6.893 | DraftKings (+211) | BetRivers (-240) | NO |
-| Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | 35.64% | 26.48% | -9.156 | FanDuel (+176) | BetRivers (-200) | NO |
-| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | 69.28% | 70.59% | +1.310 | DraftKings (-254) | FanDuel (+225) | NO |
-| Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | 39.20% | 35.22% | -3.981 | BetRivers (+148) | DraftKings (-165) | NO |
-| Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | 14.30% | 20.57% | +6.267 | MyBookie.ag (+600) | DraftKings (-790) | NO |
-| Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | 66.98% | 73.28% | +6.307 | FanDuel (-230) | DraftKings (+205) | NO |
-| Houston Texans @ Pittsburgh Steelers | 2026-12-07T01:20 | 40.54% | 45.60% | +5.057 | BetRivers (+143) | FanDuel (-156) | NO |
+| Miami Dolphins @ Denver Broncos | 2026-12-06T18:00 | 89.96% | 91.57% | +1.611 | BetMGM (-1200) | FanDuel (+870) | NO |
+| San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | 29.24% | 24.73% | -4.514 | FanDuel (+250) | DraftKings (-269) | NO |
+| Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | 33.95% | 34.85% | +0.901 | DraftKings (+192) | FanDuel (-220) | NO |
+| Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | 32.11% | 24.92% | -7.196 | DraftKings (+211) | BetRivers (-240) | NO |
+| Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | 35.64% | 26.77% | -8.872 | FanDuel (+176) | BetRivers (-200) | NO |
+| Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | 69.28% | 71.20% | +1.921 | DraftKings (-254) | FanDuel (+225) | NO |
+| Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | 39.20% | 35.18% | -4.024 | BetRivers (+148) | DraftKings (-165) | NO |
+| Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | 14.30% | 20.72% | +6.423 | MyBookie.ag (+600) | DraftKings (-790) | NO |
+| Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | 66.98% | 73.35% | +6.379 | FanDuel (-230) | DraftKings (+205) | NO |
+| Houston Texans @ Pittsburgh Steelers | 2026-12-07T01:20 | 40.54% | 45.73% | +5.183 | BetRivers (+143) | FanDuel (-156) | NO |
 | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | 70.88% | 73.52% | +2.635 | MyBookie.ag (-265) | FanDuel (+245) | NO |
 
 ## Outcome validation
