@@ -1,17 +1,17 @@
 # Model 10 — Prospective NFL Market Validation
 
-Updated: `2026-12-06T21:55:34.776441+00:00`
+Updated: `2026-12-07T03:34:19.883949+00:00`
 
 > **NO VERIFIED EDGE — RESEARCH ONLY.** This is a frozen market-derived baseline, not an independently validated predictive betting model.
 
 ## Data integrity
 
-- First-run forecasts created this execution: **0**
-- Total immutable forecast records: **57**
-- Historical odds files scanned: **27**
+- First-run forecasts created this execution: **13**
+- Total immutable forecast records: **70**
+- Historical odds files scanned: **28**
 - Rejected malformed odds observations: **0**
 - Forecasts with near-kickoff reference: **33**
-- Forecasts with verified final game results: **51**
+- Forecasts with verified final game results: **55**
 
 ## Locked pregame predictions
 
@@ -63,24 +63,37 @@ Updated: `2026-12-06T21:55:34.776441+00:00`
 | Kansas City Chiefs @ Los Angeles Rams | 2026-12-04T01:15 | 2026-11-26T23:02 | 49.19% | FanDuel (-102) | DraftKings (-108) | -2.437 | NO | VERIFIED_FINAL |
 | Jacksonville Jaguars @ Chicago Bears | 2026-12-06T18:00 | 2026-11-28T21:46 | 58.81% | DraftKings (-153) | FanDuel (+136) | 2.110 | YES | VERIFIED_FINAL |
 | Green Bay Packers @ New Orleans Saints | 2026-12-06T18:00 | 2026-11-28T21:46 | 33.00% | BetRivers (+210) | FanDuel (-230) | -4.657 | YES | VERIFIED_FINAL |
-| Miami Dolphins @ Denver Broncos | 2026-12-06T18:00 | 2026-11-30T03:29 | 89.96% | BetMGM (-1200) | FanDuel (+870) | 1.611 | YES | AWAITING_VERIFIED_RESULT |
+| Miami Dolphins @ Denver Broncos | 2026-12-06T18:00 | 2026-11-30T03:29 | 89.96% | BetMGM (-1200) | FanDuel (+870) | 1.611 | YES | VERIFIED_FINAL |
 | San Francisco 49ers @ New York Giants | 2026-12-06T18:00 | 2026-11-30T03:29 | 29.24% | FanDuel (+250) | DraftKings (-269) | -4.370 | YES | VERIFIED_FINAL |
 | Washington Commanders @ Tennessee Titans | 2026-12-06T18:00 | 2026-11-28T21:46 | 33.95% | DraftKings (+192) | FanDuel (-220) | 1.340 | YES | VERIFIED_FINAL |
 | Cincinnati Bengals @ Cleveland Browns | 2026-12-06T18:00 | 2026-11-28T21:46 | 32.11% | DraftKings (+211) | BetRivers (-240) | -5.807 | YES | VERIFIED_FINAL |
 | Detroit Lions @ Atlanta Falcons | 2026-12-06T18:00 | 2026-11-29T03:04 | 35.64% | FanDuel (+176) | BetRivers (-200) | -8.256 | YES | VERIFIED_FINAL |
 | Los Angeles Chargers @ Tampa Bay Buccaneers | 2026-12-06T18:00 | 2026-11-28T21:46 | 69.28% | DraftKings (-254) | FanDuel (+225) | 2.464 | YES | VERIFIED_FINAL |
-| Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | 2026-11-28T21:46 | 39.20% | BetRivers (+148) | DraftKings (-165) | -4.523 | NO | AWAITING_VERIFIED_RESULT |
-| Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | 2026-11-28T21:46 | 14.30% | MyBookie.ag (+600) | DraftKings (-790) | 7.061 | NO | AWAITING_VERIFIED_RESULT |
-| Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | 2026-11-28T21:46 | 66.98% | FanDuel (-230) | DraftKings (+205) | 5.713 | NO | AWAITING_VERIFIED_RESULT |
+| Philadelphia Eagles @ Arizona Cardinals | 2026-12-06T21:05 | 2026-11-28T21:46 | 39.20% | BetRivers (+148) | DraftKings (-165) | -4.523 | NO | VERIFIED_FINAL |
+| Buffalo Bills @ New England Patriots | 2026-12-06T21:25 | 2026-11-28T21:46 | 14.30% | MyBookie.ag (+600) | DraftKings (-790) | 7.061 | NO | VERIFIED_FINAL |
+| Carolina Panthers @ Minnesota Vikings | 2026-12-06T21:25 | 2026-11-28T21:46 | 66.98% | FanDuel (-230) | DraftKings (+205) | 5.713 | NO | VERIFIED_FINAL |
 | Houston Texans @ Pittsburgh Steelers | 2026-12-07T01:20 | 2026-11-30T03:29 | 40.54% | BetRivers (+143) | FanDuel (-156) | 4.983 | NO | AWAITING_VERIFIED_RESULT |
 | Dallas Cowboys @ Seattle Seahawks | 2026-12-08T01:15 | 2026-11-28T21:46 | 70.88% | MyBookie.ag (-265) | FanDuel (+245) | 2.635 | NO | AWAITING_VERIFIED_RESULT |
+| Minnesota Vikings @ New England Patriots | 2026-12-11T01:15 | 2026-12-07T03:33 | 32.09% | DraftKings (+206) | BetRivers (-230) | — | NO | AWAITING_VERIFIED_RESULT |
+| Kansas City Chiefs @ Cincinnati Bengals | 2026-12-13T18:00 | 2026-12-07T03:33 | 47.50% | BetMGM (+105) | FanDuel (-118) | — | NO | AWAITING_VERIFIED_RESULT |
+| Chicago Bears @ Miami Dolphins | 2026-12-13T18:00 | 2026-12-07T03:33 | 8.64% | FanDuel (+1100) | DraftKings (-1600) | — | NO | AWAITING_VERIFIED_RESULT |
+| Indianapolis Colts @ Philadelphia Eagles | 2026-12-13T18:00 | 2026-12-07T03:33 | 63.99% | DraftKings (-192) | BetRivers (+180) | — | NO | AWAITING_VERIFIED_RESULT |
+| Denver Broncos @ New York Jets | 2026-12-13T18:00 | 2026-12-07T03:33 | 36.99% | DraftKings (+167) | FanDuel (-180) | — | NO | AWAITING_VERIFIED_RESULT |
+| Tennessee Titans @ Detroit Lions | 2026-12-13T18:00 | 2026-12-07T03:33 | 81.63% | Bovada (-525) | FanDuel (+440) | — | NO | AWAITING_VERIFIED_RESULT |
+| Tampa Bay Buccaneers @ Baltimore Ravens | 2026-12-13T18:00 | 2026-12-07T03:33 | 54.67% | BetMGM (-130) | DraftKings (+112) | — | NO | AWAITING_VERIFIED_RESULT |
+| New Orleans Saints @ Carolina Panthers | 2026-12-13T18:00 | 2026-12-07T03:33 | 71.74% | DraftKings (-293) | FanDuel (+245) | — | NO | AWAITING_VERIFIED_RESULT |
+| Atlanta Falcons @ Cleveland Browns | 2026-12-13T18:00 | 2026-12-07T03:33 | 63.61% | DraftKings (-189) | Bovada (+175) | — | NO | AWAITING_VERIFIED_RESULT |
+| Los Angeles Chargers @ Las Vegas Raiders | 2026-12-13T21:05 | 2026-12-07T03:33 | 64.11% | BetRivers (-195) | Bovada (+170) | — | NO | AWAITING_VERIFIED_RESULT |
+| Los Angeles Rams @ San Francisco 49ers | 2026-12-13T21:25 | 2026-12-07T03:33 | 65.07% | DraftKings (-207) | FanDuel (+176) | — | NO | AWAITING_VERIFIED_RESULT |
+| New York Giants @ Seattle Seahawks | 2026-12-13T21:25 | 2026-12-07T03:33 | 73.32% | DraftKings (-311) | BetRivers (+275) | — | NO | AWAITING_VERIFIED_RESULT |
+| Buffalo Bills @ Green Bay Packers | 2026-12-14T01:20 | 2026-12-07T03:33 | 42.24% | Bovada (+130) | BetMGM (-145) | — | NO | AWAITING_VERIFIED_RESULT |
 
 ## Future outcome scoring
 
-- Evaluated count: **51**
-- Mean Brier: **0.1971**
-- Mean log loss: **0.5748**
-- Winner accuracy: **68.6%**
+- Evaluated count: **55**
+- Mean Brier: **0.2050**
+- Mean log loss: **0.5946**
+- Winner accuracy: **67.3%**
 These are baseline forecast accuracy metrics, not evidence of a betting edge.
 
 ## Validation rules

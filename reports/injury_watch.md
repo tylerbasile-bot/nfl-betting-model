@@ -1,10 +1,10 @@
 # QB & Offensive-Line Injury Watch
 
-Generated: `2026-12-06T21:55:34.123097+00:00`
+Generated: `2026-12-07T03:34:18.855549+00:00`
 
 > Observation-only. No starter classification, game-day availability prediction, or positive-EV signal.
 
-- Snapshot file: `data/injury_observations/2026-12-06.csv`
+- Snapshot file: `data/injury_observations/2026-12-07.csv`
 - QB/OL injury-report rows recorded: **807**
 
 The source may include prior weeks; below is only the largest observed week in the dataset, not automatically the current week's confirmed report.
@@ -20,7 +20,7 @@ The source may include prior weeks; below is only the largest observed week in t
 | CHI | 1 | 2 | 0 | 1 |
 | CIN | 1 | 1 | 1 | 0 |
 | CLE | 0 | 3 | 0 | 0 |
-| DAL | 0 | 2 | 0 | 0 |
+| DAL | 0 | 2 | 0 | 2 |
 | DET | 0 | 1 | 0 | 1 |
 | GB | 0 | 1 | 0 | 1 |
 | HOU | 1 | 3 | 0 | 0 |
@@ -34,8 +34,8 @@ The source may include prior weeks; below is only the largest observed week in t
 | NO | 1 | 3 | 1 | 0 |
 | NYG | 1 | 1 | 0 | 1 |
 | PHI | 1 | 2 | 0 | 0 |
-| PIT | 0 | 1 | 0 | 1 |
-| SEA | 0 | 3 | 0 | 0 |
+| PIT | 0 | 1 | 0 | 0 |
+| SEA | 0 | 3 | 0 | 2 |
 | SF | 2 | 2 | 1 | 1 |
 | TEN | 0 | 4 | 0 | 4 |
 | WAS | 1 | 3 | 0 | 1 |
