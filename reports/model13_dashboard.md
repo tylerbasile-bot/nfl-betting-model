@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-07T03:34:20.126995+00:00`
+Updated: `2026-12-07T15:32:49.260773+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
 - New frozen candidate observations: **1**
-- Total locked observations: **28**
+- Total locked observations: **29**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
 - With verified finals: **26**
@@ -44,6 +44,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Carolina Panthers @ Minnesota Vikings | AWAY | BetRivers (+285) | 26.89% | +3.54% | 25.47% | -1.93% | — | — | VERIFIED_FINAL |
 | Dallas Cowboys @ Seattle Seahawks | AWAY | FanDuel (+265) | 28.20% | +2.91% | 26.86% | -1.96% | — | — | PENDING |
 | Chicago Bears @ Miami Dolphins | HOME | FanDuel (+1100) | 8.89% | +6.63% | 5.86% | -29.67% | — | — | PENDING |
+| Tennessee Titans @ Detroit Lions | AWAY | DraftKings (+451) | 19.12% | +5.35% | 17.14% | -5.55% | — | — | PENDING |
 
 ## Outcome evaluation
 
