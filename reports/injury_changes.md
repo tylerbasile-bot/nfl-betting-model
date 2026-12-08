@@ -1,23 +1,19 @@
 # Observed QB / Offensive-Line Injury Changes
 
-Generated: `2026-12-07T15:32:48.157857+00:00`
+Generated: `2026-12-08T05:06:26.339130+00:00`
 
 > Observation-only. No prediction of availability or validated positive EV.
 
-- Dated observation files: **28**
+- Dated observation files: **29**
 - Newly observed player-week entries: **0**
-- Changes to reported statuses/practice participation: **5**
+- Changes to reported statuses/practice participation: **0**
 
 **Comparison scope:** only the two latest dated captures; no attempt to infer that a player recovered because a report row disappeared. Status dates supplied by the source are NOT proof of when bettors could have known the update.
 
-Previous source capture: `2026-12-06.csv`; latest: `2026-12-07.csv`.
+Previous source capture: `2026-12-07.csv`; latest: `2026-12-08.csv`.
 
 | Team | Player | Group | Prior report | New report | Prior practice | New practice |
 |---|---|---|---|---|---|---|
-| DAL | TJ Bass | OL | — | Out | Did Not Participate In Practice | Did Not Participate In Practice |
-| DAL | Tyler Booker | OL | — | Questionable | Limited Participation in Practice | Limited Participation in Practice |
-| PIT | Gennings Dunker | OL | Questionable | — | Full Participation in Practice | Full Participation in Practice |
-| SEA | Abraham Lucas | OL | — | Out | Did Not Participate In Practice | Did Not Participate In Practice |
-| SEA | Anthony Bradford | OL | — | Out | Did Not Participate In Practice | Did Not Participate In Practice |
+| No comparable status changes observed | — | — | — | — | — | — |
 
 **Missing information is not a healthy designation; a report entry does not confirm starting status.**

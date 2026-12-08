@@ -1,17 +1,17 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-07T15:32:49.571589+00:00`
+Updated: `2026-12-08T05:06:27.694424+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **29**
-- With any later five-book fresh market observation: **28**
-- With later selected-sportsbook observation: **28**
+- Frozen prospective selections: **30**
+- With any later five-book fresh market observation: **29**
+- With later selected-sportsbook observation: **29**
 - With five-book observation within 3h of kickoff: **17**
 - With selected-sportsbook observation within 3h of kickoff: **17**
-- With independently verified final outcomes: **26**
+- With independently verified final outcomes: **27**
 
 ## Frozen selections and follow-up
 
@@ -43,15 +43,16 @@ Updated: `2026-12-07T15:32:49.571589+00:00`
 | Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY · FanDuel | 275 | +0.818 pp | +0.818 pp | +2.745 pp | LOSS |
 | Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.941 pp | — | — | WIN |
 | Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | +0.417 pp | — | — | LOSS |
-| Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +1.789 pp | — | — | PENDING |
-| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.456 pp | — | — | PENDING |
-| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | — | — | — | PENDING |
+| Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +1.789 pp | — | — | LOSS |
+| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.531 pp | — | — | PENDING |
+| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | — | — | — | PENDING |
+| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +2.498 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **26**, wins: **6**
-- Flat-one-unit hypothetical profit: **-1.910 units**
-- Flat-one-unit ROI on verified finals only: **-7.35%**
+- Settled selections: **27**, wins: **6**
+- Flat-one-unit hypothetical profit: **-2.910 units**
+- Flat-one-unit ROI on verified finals only: **-10.78%**
 
 ## Audit rules and limitations
 

@@ -1,14 +1,14 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-07T15:32:49.260773+00:00`
+Updated: `2026-12-08T05:06:27.147453+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
 - New frozen candidate observations: **1**
-- Total locked observations: **29**
+- Total locked observations: **30**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
-- With verified finals: **26**
+- With verified finals: **27**
 
 ## Precommitted selection rule
 
@@ -42,13 +42,14 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Los Angeles Chargers @ Tampa Bay Buccaneers | AWAY | FanDuel (+275) | 27.44% | +2.89% | 25.90% | -2.89% | +0.818 pp | +2.745 pp | VERIFIED_FINAL |
 | Buffalo Bills @ New England Patriots | HOME | BetRivers (+500) | 17.42% | +4.51% | 15.10% | -9.40% | — | — | VERIFIED_FINAL |
 | Carolina Panthers @ Minnesota Vikings | AWAY | BetRivers (+285) | 26.89% | +3.54% | 25.47% | -1.93% | — | — | VERIFIED_FINAL |
-| Dallas Cowboys @ Seattle Seahawks | AWAY | FanDuel (+265) | 28.20% | +2.91% | 26.86% | -1.96% | — | — | PENDING |
+| Dallas Cowboys @ Seattle Seahawks | AWAY | FanDuel (+265) | 28.20% | +2.91% | 26.86% | -1.96% | — | — | VERIFIED_FINAL |
 | Chicago Bears @ Miami Dolphins | HOME | FanDuel (+1100) | 8.89% | +6.63% | 5.86% | -29.67% | — | — | PENDING |
+| Houston Texans @ Washington Commanders | HOME | BetOnline.ag (+136) | 43.45% | +2.54% | 42.94% | +1.35% | — | — | PENDING |
 | Tennessee Titans @ Detroit Lions | AWAY | DraftKings (+451) | 19.12% | +5.35% | 17.14% | -5.55% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-7.35%** over 26 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-10.78%** over 27 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 

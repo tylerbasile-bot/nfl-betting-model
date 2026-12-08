@@ -1,23 +1,23 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-07T15:32:49.728232+00:00`
+Generated UTC: `2026-12-08T05:06:27.779848+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
 ## 1. Sample accrual (no forced picks)
 
-- Frozen prospective selections: **29/100** (planning target, not a sufficient statistical sample guarantee).
-- Independently verified results: **26**.
-- Games with kickoff reached: **26**; games not yet kicked off: **3**.
+- Frozen prospective selections: **30/100** (planning target, not a sufficient statistical sample guarantee).
+- Independently verified results: **27**.
+- Games with kickoff reached: **27**; games not yet kicked off: **3**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
 ## 2. Market validation coverage
 
-- Later five-book market references: **28/29**.
-- Later selected-book quotes: **28/29**.
-- Near-kickoff (<=3h) five-book references: **17/29**.
-- Near-kickoff selected-book quotes: **17/29**.
-- Matured games missing a near-kickoff market quote: **9/26**.
+- Later five-book market references: **29/30**.
+- Later selected-book quotes: **29/30**.
+- Near-kickoff (<=3h) five-book references: **17/30**.
+- Near-kickoff selected-book quotes: **17/30**.
+- Matured games missing a near-kickoff market quote: **10/27**.
 - Observed near-kickoff market shift mean: **-0.483 percentage points** (n=17).
 - Observed same-book near-kickoff implied-price shift mean: **+1.221 percentage points** (n=17).
 - These measures are market-price movement proxies, **not** certified closing-line value.
@@ -30,7 +30,7 @@ Generated UTC: `2026-12-07T15:32:49.728232+00:00`
 - PRICE_UNAVAILABLE: **0**.
 - REGION_RESTRICTED: **0**.
 - UNKNOWN: **0**.
-- UNREVIEWED: **29**.
+- UNREVIEWED: **30**.
 
 Prices from the odds feed are **not proof of fillability**. The optional manual CSV
 `data/model13/execution_observations.csv` can document independently checked
@@ -39,11 +39,11 @@ personal financial data, or identifying screenshots in the repository.
 
 ## 4. Probability calibration, selected-side reference only
 
-- Mean predicted selected-side win probability (other-book no-vig median): **22.90%**.
-- Actual selected-side win rate: **23.08%**.
-- Selected-side Brier score: **0.15913**.
-- Selected-side log loss: **0.48922**.
-- Calibration gap (actual minus reference mean): **+0.17%**.
+- Mean predicted selected-side win probability (other-book no-vig median): **23.10%**.
+- Actual selected-side win rate: **22.22%**.
+- Selected-side Brier score: **0.15618**.
+- Selected-side log loss: **0.48337**.
+- Calibration gap (actual minus reference mean): **-0.88%**.
 - **Insufficient observations for meaningful calibration reliability bins; do not infer model validity.**
 
 ### Interpretation requirements
@@ -58,7 +58,7 @@ personal financial data, or identifying screenshots in the repository.
 
 - Candidates with audit warnings: **0**.
 - Candidates awaiting verified finals: **3**.
-- Candidates missing near-kickoff market observations: **12**.
-- Candidates without independent execution confirmation: **29**.
+- Candidates missing near-kickoff market observations: **13**.
+- Candidates without independent execution confirmation: **30**.
 
 The live Model 13 selection rule remains unchanged. Do not use this dashboard as a wagering signal.
