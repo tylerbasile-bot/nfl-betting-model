@@ -1,14 +1,14 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-08T05:06:27.694424+00:00`
+Updated: `2026-12-08T18:39:35.536319+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
 - Frozen prospective selections: **30**
-- With any later five-book fresh market observation: **29**
-- With later selected-sportsbook observation: **29**
+- With any later five-book fresh market observation: **30**
+- With later selected-sportsbook observation: **30**
 - With five-book observation within 3h of kickoff: **17**
 - With selected-sportsbook observation within 3h of kickoff: **17**
 - With independently verified final outcomes: **27**
@@ -44,9 +44,9 @@ Updated: `2026-12-08T05:06:27.694424+00:00`
 | Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.941 pp | — | — | WIN |
 | Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | +0.417 pp | — | — | LOSS |
 | Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +1.789 pp | — | — | LOSS |
-| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.531 pp | — | — | PENDING |
-| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | — | — | — | PENDING |
-| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +2.498 pp | — | — | PENDING |
+| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.674 pp | — | — | PENDING |
+| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -0.765 pp | — | — | PENDING |
+| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +2.342 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
