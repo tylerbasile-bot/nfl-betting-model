@@ -1,12 +1,12 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-08T18:39:35.536319+00:00`
+Updated: `2026-12-09T04:50:40.601952+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **30**
+- Frozen prospective selections: **31**
 - With any later five-book fresh market observation: **30**
 - With later selected-sportsbook observation: **30**
 - With five-book observation within 3h of kickoff: **17**
@@ -45,8 +45,9 @@ Updated: `2026-12-08T18:39:35.536319+00:00`
 | Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | +0.417 pp | — | — | LOSS |
 | Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +1.789 pp | — | — | LOSS |
 | Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.674 pp | — | — | PENDING |
-| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -0.765 pp | — | — | PENDING |
-| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +2.342 pp | — | — | PENDING |
+| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -0.698 pp | — | — | PENDING |
+| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +3.608 pp | — | — | PENDING |
+| New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | — | — | — | PENDING |
 
 ## Descriptive paper outcomes
 

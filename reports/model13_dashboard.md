@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-08T18:39:35.216558+00:00`
+Updated: `2026-12-09T04:50:40.351584+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **30**
+- New frozen candidate observations: **1**
+- Total locked observations: **31**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
 - With verified finals: **27**
@@ -46,6 +46,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Chicago Bears @ Miami Dolphins | HOME | FanDuel (+1100) | 8.89% | +6.63% | 5.86% | -29.67% | — | — | PENDING |
 | Houston Texans @ Washington Commanders | HOME | BetOnline.ag (+136) | 43.45% | +2.54% | 42.94% | +1.35% | — | — | PENDING |
 | Tennessee Titans @ Detroit Lions | AWAY | DraftKings (+451) | 19.12% | +5.35% | 17.14% | -5.55% | — | — | PENDING |
+| New York Giants @ Seattle Seahawks | AWAY | FanDuel (+295) | 25.98% | +2.62% | 24.27% | -4.15% | — | — | PENDING |
 
 ## Outcome evaluation
 

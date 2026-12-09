@@ -1,16 +1,16 @@
 # Observed QB / Offensive-Line Injury Changes
 
-Generated: `2026-12-08T18:39:34.544417+00:00`
+Generated: `2026-12-09T04:50:39.817763+00:00`
 
 > Observation-only. No prediction of availability or validated positive EV.
 
-- Dated observation files: **29**
+- Dated observation files: **30**
 - Newly observed player-week entries: **0**
 - Changes to reported statuses/practice participation: **0**
 
 **Comparison scope:** only the two latest dated captures; no attempt to infer that a player recovered because a report row disappeared. Status dates supplied by the source are NOT proof of when bettors could have known the update.
 
-Previous source capture: `2026-12-07.csv`; latest: `2026-12-08.csv`.
+Previous source capture: `2026-12-08.csv`; latest: `2026-12-09.csv`.
 
 | Team | Player | Group | Prior report | New report | Prior practice | New practice |
 |---|---|---|---|---|---|---|
