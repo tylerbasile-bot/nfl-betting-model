@@ -1,22 +1,22 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-10T10:28:21.685051+00:00`
+Generated UTC: `2026-12-11T05:56:19.708414+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
 ## 1. Sample accrual (no forced picks)
 
-- Frozen prospective selections: **31/100** (planning target, not a sufficient statistical sample guarantee).
+- Frozen prospective selections: **32/100** (planning target, not a sufficient statistical sample guarantee).
 - Independently verified results: **27**.
-- Games with kickoff reached: **27**; games not yet kicked off: **4**.
+- Games with kickoff reached: **27**; games not yet kicked off: **5**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
 ## 2. Market validation coverage
 
-- Later five-book market references: **31/31**.
-- Later selected-book quotes: **31/31**.
-- Near-kickoff (<=3h) five-book references: **17/31**.
-- Near-kickoff selected-book quotes: **17/31**.
+- Later five-book market references: **31/32**.
+- Later selected-book quotes: **31/32**.
+- Near-kickoff (<=3h) five-book references: **17/32**.
+- Near-kickoff selected-book quotes: **17/32**.
 - Matured games missing a near-kickoff market quote: **10/27**.
 - Observed near-kickoff market shift mean: **-0.483 percentage points** (n=17).
 - Observed same-book near-kickoff implied-price shift mean: **+1.221 percentage points** (n=17).
@@ -30,7 +30,7 @@ Generated UTC: `2026-12-10T10:28:21.685051+00:00`
 - PRICE_UNAVAILABLE: **0**.
 - REGION_RESTRICTED: **0**.
 - UNKNOWN: **0**.
-- UNREVIEWED: **31**.
+- UNREVIEWED: **32**.
 
 Prices from the odds feed are **not proof of fillability**. The optional manual CSV
 `data/model13/execution_observations.csv` can document independently checked
@@ -57,8 +57,8 @@ personal financial data, or identifying screenshots in the repository.
 ## 5. Data-quality / pending work
 
 - Candidates with audit warnings: **0**.
-- Candidates awaiting verified finals: **4**.
-- Candidates missing near-kickoff market observations: **14**.
-- Candidates without independent execution confirmation: **31**.
+- Candidates awaiting verified finals: **5**.
+- Candidates missing near-kickoff market observations: **15**.
+- Candidates without independent execution confirmation: **32**.
 
 The live Model 13 selection rule remains unchanged. Do not use this dashboard as a wagering signal.
