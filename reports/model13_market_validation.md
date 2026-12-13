@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-13T06:28:53.335521+00:00`
+Updated: `2026-12-13T23:51:59.567783+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -11,7 +11,7 @@ Updated: `2026-12-13T06:28:53.335521+00:00`
 - With later selected-sportsbook observation: **32**
 - With five-book observation within 3h of kickoff: **17**
 - With selected-sportsbook observation within 3h of kickoff: **17**
-- With independently verified final outcomes: **27**
+- With independently verified final outcomes: **30**
 
 ## Frozen selections and follow-up
 
@@ -44,17 +44,17 @@ Updated: `2026-12-13T06:28:53.335521+00:00`
 | Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.941 pp | — | — | WIN |
 | Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | +0.417 pp | — | — | LOSS |
 | Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +1.789 pp | — | — | LOSS |
-| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.173 pp | — | — | PENDING |
-| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -3.359 pp | — | — | PENDING |
-| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +0.781 pp | — | — | PENDING |
+| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.173 pp | — | — | LOSS |
+| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -3.359 pp | — | — | WIN |
+| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +0.781 pp | — | — | LOSS |
 | Los Angeles Rams @ San Francisco 49ers | AWAY · BetRivers | 230 | +0.300 pp | — | — | PENDING |
 | New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.805 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **27**, wins: **6**
-- Flat-one-unit hypothetical profit: **-2.910 units**
-- Flat-one-unit ROI on verified finals only: **-10.78%**
+- Settled selections: **30**, wins: **7**
+- Flat-one-unit hypothetical profit: **-3.550 units**
+- Flat-one-unit ROI on verified finals only: **-11.83%**
 
 ## Audit rules and limitations
 
