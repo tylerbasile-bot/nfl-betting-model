@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-12T14:52:49.355503+00:00`
+Updated: `2026-12-13T06:28:53.335521+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -44,11 +44,11 @@ Updated: `2026-12-12T14:52:49.355503+00:00`
 | Buffalo Bills @ New England Patriots | HOME · BetRivers | 500 | +3.941 pp | — | — | WIN |
 | Carolina Panthers @ Minnesota Vikings | AWAY · BetRivers | 285 | +0.417 pp | — | — | LOSS |
 | Dallas Cowboys @ Seattle Seahawks | AWAY · FanDuel | 265 | +1.789 pp | — | — | LOSS |
-| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | +0.314 pp | — | — | PENDING |
-| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -3.558 pp | — | — | PENDING |
-| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +0.553 pp | — | — | PENDING |
-| Los Angeles Rams @ San Francisco 49ers | AWAY · BetRivers | 230 | +0.000 pp | — | — | PENDING |
-| New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.620 pp | — | — | PENDING |
+| Chicago Bears @ Miami Dolphins | HOME · FanDuel | 1100 | -0.173 pp | — | — | PENDING |
+| Houston Texans @ Washington Commanders | HOME · BetOnline.ag | 136 | -3.359 pp | — | — | PENDING |
+| Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +0.781 pp | — | — | PENDING |
+| Los Angeles Rams @ San Francisco 49ers | AWAY · BetRivers | 230 | +0.300 pp | — | — | PENDING |
+| New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.805 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
