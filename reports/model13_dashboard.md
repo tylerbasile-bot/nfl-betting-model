@@ -1,14 +1,14 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-13T23:51:58.762689+00:00`
+Updated: `2026-12-14T14:21:04.830134+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **32**
+- New frozen candidate observations: **3**
+- Total locked observations: **35**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
-- With verified finals: **30**
+- With verified finals: **32**
 
 ## Precommitted selection rule
 
@@ -46,12 +46,15 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Chicago Bears @ Miami Dolphins | HOME | FanDuel (+1100) | 8.89% | +6.63% | 5.86% | -29.67% | — | — | VERIFIED_FINAL |
 | Houston Texans @ Washington Commanders | HOME | BetOnline.ag (+136) | 43.45% | +2.54% | 42.94% | +1.35% | — | — | VERIFIED_FINAL |
 | Tennessee Titans @ Detroit Lions | AWAY | DraftKings (+451) | 19.12% | +5.35% | 17.14% | -5.55% | — | — | VERIFIED_FINAL |
-| Los Angeles Rams @ San Francisco 49ers | AWAY | BetRivers (+230) | 31.11% | +2.67% | 30.06% | -0.81% | — | — | PENDING |
-| New York Giants @ Seattle Seahawks | AWAY | FanDuel (+295) | 25.98% | +2.62% | 24.27% | -4.15% | — | — | PENDING |
+| Los Angeles Rams @ San Francisco 49ers | AWAY | BetRivers (+230) | 31.11% | +2.67% | 30.06% | -0.81% | — | — | VERIFIED_FINAL |
+| New York Giants @ Seattle Seahawks | AWAY | FanDuel (+295) | 25.98% | +2.62% | 24.27% | -4.15% | — | — | VERIFIED_FINAL |
+| San Francisco 49ers @ Los Angeles Chargers | HOME | BetRivers (+650) | 14.68% | +10.07% | 12.37% | -7.24% | — | — | PENDING |
+| Seattle Seahawks @ Philadelphia Eagles | HOME | MyBookie.ag (+420) | 19.79% | +2.89% | 17.96% | -6.63% | — | — | PENDING |
+| Dallas Cowboys @ Los Angeles Rams | AWAY | FanDuel (+205) | 33.48% | +2.12% | 32.38% | -1.23% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-11.83%** over 30 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-17.34%** over 32 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 
