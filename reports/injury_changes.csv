@@ -1,2 +1,1 @@
 previous_observed_utc,current_observed_utc,season,week,team,player_id,player_name,position,group,change_type,prior_report_status,current_report_status,prior_practice_status,current_practice_status,source_date_modified
-2026-12-13T06:28:52.214979+00:00,2026-12-14T14:21:03.649013+00:00,2026,14,JAX,00-0036655,Cole Van Lanen,T,OL,REPORTED_STATUS_CHANGED,,,Limited Participation in Practice,Full Participation in Practice,

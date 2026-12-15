@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-14T14:21:04.830134+00:00`
+Updated: `2026-12-15T12:46:03.605680+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **3**
-- Total locked observations: **35**
+- New frozen candidate observations: **1**
+- Total locked observations: **36**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
 - With verified finals: **32**
@@ -50,6 +50,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New York Giants @ Seattle Seahawks | AWAY | FanDuel (+295) | 25.98% | +2.62% | 24.27% | -4.15% | — | — | VERIFIED_FINAL |
 | San Francisco 49ers @ Los Angeles Chargers | HOME | BetRivers (+650) | 14.68% | +10.07% | 12.37% | -7.24% | — | — | PENDING |
 | Seattle Seahawks @ Philadelphia Eagles | HOME | MyBookie.ag (+420) | 19.79% | +2.89% | 17.96% | -6.63% | — | — | PENDING |
+| Miami Dolphins @ Green Bay Packers | AWAY | FanDuel (+730) | 12.83% | +6.51% | 10.39% | -13.75% | — | — | PENDING |
 | Dallas Cowboys @ Los Angeles Rams | AWAY | FanDuel (+205) | 33.48% | +2.12% | 32.38% | -1.23% | — | — | PENDING |
 
 ## Outcome evaluation
