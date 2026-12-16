@@ -1,14 +1,14 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-15T12:46:03.830661+00:00`
+Updated: `2026-12-16T06:59:52.874865+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
 - Frozen prospective selections: **36**
-- With any later five-book fresh market observation: **35**
-- With later selected-sportsbook observation: **35**
+- With any later five-book fresh market observation: **36**
+- With later selected-sportsbook observation: **36**
 - With five-book observation within 3h of kickoff: **17**
 - With selected-sportsbook observation within 3h of kickoff: **17**
 - With independently verified final outcomes: **32**
@@ -49,10 +49,10 @@ Updated: `2026-12-15T12:46:03.830661+00:00`
 | Tennessee Titans @ Detroit Lions | AWAY · DraftKings | 451 | +0.781 pp | — | — | LOSS |
 | Los Angeles Rams @ San Francisco 49ers | AWAY · BetRivers | 230 | +0.300 pp | — | — | LOSS |
 | New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.805 pp | — | — | LOSS |
-| San Francisco 49ers @ Los Angeles Chargers | HOME · BetRivers | 650 | +0.489 pp | — | — | PENDING |
-| Seattle Seahawks @ Philadelphia Eagles | HOME · MyBookie.ag | 420 | -3.073 pp | — | — | PENDING |
-| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | — | — | — | PENDING |
-| Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +2.427 pp | — | — | PENDING |
+| San Francisco 49ers @ Los Angeles Chargers | HOME · BetRivers | 650 | +1.266 pp | — | — | PENDING |
+| Seattle Seahawks @ Philadelphia Eagles | HOME · MyBookie.ag | 420 | -3.097 pp | — | — | PENDING |
+| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.016 pp | — | — | PENDING |
+| Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +3.554 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
