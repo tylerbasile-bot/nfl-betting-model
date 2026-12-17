@@ -1,1 +1,8 @@
 previous_observed_utc,current_observed_utc,season,week,team,player_id,player_name,position,group,change_type,prior_report_status,current_report_status,prior_practice_status,current_practice_status,source_date_modified
+,2026-12-17T01:26:57.564247+00:00,2026,15,CHI,00-0040740,Ozzy Trapilo,T,OL,FIRST_OBSERVED_IN_THIS_WEEK,,,,Did Not Participate In Practice,
+,2026-12-17T01:26:57.564247+00:00,2026,15,LAC,00-0041058,Travis Burke,T,OL,FIRST_OBSERVED_IN_THIS_WEEK,,,,Limited Participation in Practice,
+,2026-12-17T01:26:57.564247+00:00,2026,15,PHI,00-0040587,Drew Kendall,C,OL,FIRST_OBSERVED_IN_THIS_WEEK,,,,Did Not Participate In Practice,
+,2026-12-17T01:26:57.564247+00:00,2026,15,SEA,00-0037812,Abraham Lucas,T,OL,FIRST_OBSERVED_IN_THIS_WEEK,,,,Limited Participation in Practice,
+,2026-12-17T01:26:57.564247+00:00,2026,15,SEA,00-0034342,Quenton Nelson,G,OL,FIRST_OBSERVED_IN_THIS_WEEK,,,,Did Not Participate In Practice,
+,2026-12-17T01:26:57.564247+00:00,2026,15,SF,00-0039351,Dominick Puni,G,OL,FIRST_OBSERVED_IN_THIS_WEEK,,,,Limited Participation in Practice,
+,2026-12-17T01:26:57.564247+00:00,2026,15,SF,00-0036972,Mac Jones,QB,QB,FIRST_OBSERVED_IN_THIS_WEEK,,,,Limited Participation in Practice,
