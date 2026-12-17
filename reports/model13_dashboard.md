@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-17T01:26:58.359795+00:00`
+Updated: `2026-12-17T08:31:58.910208+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
 - New frozen candidate observations: **1**
-- Total locked observations: **38**
+- Total locked observations: **39**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
 - With verified finals: **32**
@@ -54,6 +54,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY | DraftKings (+267) | 28.05% | +2.94% | 26.53% | -2.63% | — | — | PENDING |
 | New York Jets @ Arizona Cardinals | HOME | FanDuel (+205) | 33.63% | +2.58% | 32.47% | -0.95% | — | — | PENDING |
 | Dallas Cowboys @ Los Angeles Rams | AWAY | FanDuel (+205) | 33.48% | +2.12% | 32.38% | -1.23% | — | — | PENDING |
+| New England Patriots @ Kansas City Chiefs | AWAY | MyBookie.ag (+500) | 17.23% | +3.36% | 15.14% | -9.15% | — | — | PENDING |
 
 ## Outcome evaluation
 
