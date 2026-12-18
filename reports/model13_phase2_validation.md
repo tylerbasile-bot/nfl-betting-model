@@ -1,13 +1,13 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-18T01:30:36.906231+00:00`
+Generated UTC: `2026-12-18T08:24:25.404644+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
 ## 1. Sample accrual (no forced picks)
 
 - Frozen prospective selections: **39/100** (planning target, not a sufficient statistical sample guarantee).
-- Independently verified results: **32**.
+- Independently verified results: **33**.
 - Games with kickoff reached: **33**; games not yet kicked off: **6**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
@@ -39,15 +39,15 @@ personal financial data, or identifying screenshots in the repository.
 
 ## 4. Probability calibration, selected-side reference only
 
-- Mean predicted selected-side win probability (other-book no-vig median): **23.51%**.
-- Actual selected-side win rate: **21.88%**.
-- Selected-side Brier score: **0.14829**.
-- Selected-side log loss: **0.46448**.
-- Calibration gap (actual minus reference mean): **-1.63%**.
+- Mean predicted selected-side win probability (other-book no-vig median): **23.24%**.
+- Actual selected-side win rate: **21.21%**.
+- Selected-side Brier score: **0.14445**.
+- Selected-side log loss: **0.45521**.
+- Calibration gap (actual minus reference mean): **-2.03%**.
 
 | Probability bin | Count | Mean predicted | Observed win rate |
 |---|---:|---:|---:|
-| 0%–20% | 12 | 15.2% | 8.3% |
+| 0%–20% | 13 | 15.2% | 7.7% |
 | 20%–40% | 18 | 26.9% | 22.2% |
 | 40%–60% | 2 | 42.2% | 100.0% |
 
@@ -62,7 +62,7 @@ personal financial data, or identifying screenshots in the repository.
 ## 5. Data-quality / pending work
 
 - Candidates with audit warnings: **0**.
-- Candidates awaiting verified finals: **7**.
+- Candidates awaiting verified finals: **6**.
 - Candidates missing near-kickoff market observations: **22**.
 - Candidates without independent execution confirmation: **39**.
 

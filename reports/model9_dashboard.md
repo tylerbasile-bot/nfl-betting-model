@@ -1,6 +1,6 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-18T01:30:35+00:00`
+Generated: `2026-12-18T08:24:24+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
@@ -10,7 +10,7 @@ Generated: `2026-12-18T01:30:35+00:00`
 - Pregame games with at least 4 fresh books: **92**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **34**
-- Games with verified results supplied: **72**
+- Games with verified results supplied: **73**
 
 ## Pregame baseline and movement
 
@@ -89,13 +89,13 @@ Generated: `2026-12-18T01:30:35+00:00`
 | Buffalo Bills @ Green Bay Packers | 2026-12-14T01:20 | 42.24% | 42.36% | +0.125 | Bovada (+130) | BetMGM (-145) | YES |
 | Pittsburgh Steelers @ Jacksonville Jaguars | 2026-12-15T01:15 | 70.51% | 70.51% | +0.000 | DraftKings (-258) | Bovada (+240) | NO |
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-18T01:15 | 11.94% | 19.23% | +7.289 | BetRivers (+750) | DraftKings (-1060) | NO |
-| Seattle Seahawks @ Philadelphia Eagles | 2026-12-19T22:00 | 22.88% | 16.69% | -6.189 | BetRivers (+340) | FanDuel (-370) | NO |
+| Seattle Seahawks @ Philadelphia Eagles | 2026-12-19T22:00 | 22.88% | 16.27% | -6.611 | BetRivers (+340) | FanDuel (-370) | NO |
 | Chicago Bears @ Buffalo Bills | 2026-12-20T01:20 | 53.02% | 59.71% | +6.690 | FanDuel (-122) | BetRivers (+107) | NO |
 | Cincinnati Bengals @ Carolina Panthers | 2026-12-20T18:00 | 38.41% | 37.21% | -1.201 | FanDuel (+158) | DraftKings (-175) | NO |
-| Cleveland Browns @ New York Giants | 2026-12-20T18:00 | 55.60% | 59.31% | +3.708 | FanDuel (-134) | DraftKings (+123) | NO |
+| Cleveland Browns @ New York Giants | 2026-12-20T18:00 | 55.60% | 59.08% | +3.484 | FanDuel (-134) | DraftKings (+123) | NO |
 | Jacksonville Jaguars @ Houston Texans | 2026-12-20T18:00 | 46.01% | 60.40% | +14.392 | FanDuel (+114) | DraftKings (-123) | NO |
-| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20T18:00 | 58.72% | 56.57% | -2.148 | DraftKings (-152) | BetMGM (+135) | NO |
-| Indianapolis Colts @ Tennessee Titans | 2026-12-20T18:00 | 52.27% | 48.02% | -4.250 | FanDuel (-116) | DraftKings (+105) | NO |
+| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20T18:00 | 58.72% | 56.56% | -2.159 | DraftKings (-152) | BetMGM (+135) | NO |
+| Indianapolis Colts @ Tennessee Titans | 2026-12-20T18:00 | 52.27% | 47.86% | -4.412 | FanDuel (-116) | DraftKings (+105) | NO |
 | Atlanta Falcons @ Washington Commanders | 2026-12-20T18:00 | 67.99% | 69.47% | +1.481 | DraftKings (-227) | FanDuel (+210) | NO |
 | Miami Dolphins @ Green Bay Packers | 2026-12-20T18:00 | 87.46% | 86.52% | -0.946 | FanDuel (-1000) | DraftKings (+680) | NO |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20T18:00 | 71.68% | 72.13% | +0.446 | FanDuel (-290) | DraftKings (+255) | NO |
@@ -111,10 +111,10 @@ Generated: `2026-12-18T01:30:35+00:00`
 
 ## Outcome validation
 
-- Evaluated games: **72**
-- Market baseline Brier score: **0.2008** (lower is better)
-- Market baseline log loss: **0.5846** (lower is better)
-- Market baseline winner accuracy: **66.7%**
+- Evaluated games: **73**
+- Market baseline Brier score: **0.1982** (lower is better)
+- Market baseline log loss: **0.5784** (lower is better)
+- Market baseline winner accuracy: **67.1%**
 
 This is a market baseline, **not** an independently trained predictive model.
 
