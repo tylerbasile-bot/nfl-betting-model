@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-19T18:35:28.793274+00:00`
+Updated: `2026-12-19T23:07:35.446332+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -51,9 +51,9 @@ Updated: `2026-12-19T18:35:28.793274+00:00`
 | New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.805 pp | — | — | LOSS |
 | San Francisco 49ers @ Los Angeles Chargers | HOME · BetRivers | 650 | +4.555 pp | — | — | LOSS |
 | Seattle Seahawks @ Philadelphia Eagles | HOME · MyBookie.ag | 420 | -3.482 pp | — | — | PENDING |
-| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.523 pp | — | — | PENDING |
-| New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.286 pp | — | — | PENDING |
-| New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | -0.532 pp | — | — | PENDING |
+| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.650 pp | — | — | PENDING |
+| New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.464 pp | — | — | PENDING |
+| New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | +0.113 pp | — | — | PENDING |
 | Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +2.231 pp | — | — | PENDING |
 | New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.362 pp | — | — | PENDING |
 
