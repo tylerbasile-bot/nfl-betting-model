@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-18T22:06:20.596130+00:00`
+Updated: `2026-12-19T01:22:44.199004+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -54,7 +54,7 @@ Updated: `2026-12-18T22:06:20.596130+00:00`
 | Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.350 pp | — | — | PENDING |
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.176 pp | — | — | PENDING |
 | New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | -1.556 pp | — | — | PENDING |
-| Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +2.178 pp | — | — | PENDING |
+| Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +2.231 pp | — | — | PENDING |
 | New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.362 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
