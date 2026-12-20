@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-19T23:07:35.446332+00:00`
+Updated: `2026-12-20T05:11:58.783792+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -11,7 +11,7 @@ Updated: `2026-12-19T23:07:35.446332+00:00`
 - With later selected-sportsbook observation: **39**
 - With five-book observation within 3h of kickoff: **17**
 - With selected-sportsbook observation within 3h of kickoff: **17**
-- With independently verified final outcomes: **33**
+- With independently verified final outcomes: **34**
 
 ## Frozen selections and follow-up
 
@@ -50,18 +50,18 @@ Updated: `2026-12-19T23:07:35.446332+00:00`
 | Los Angeles Rams @ San Francisco 49ers | AWAY · BetRivers | 230 | +0.300 pp | — | — | LOSS |
 | New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.805 pp | — | — | LOSS |
 | San Francisco 49ers @ Los Angeles Chargers | HOME · BetRivers | 650 | +4.555 pp | — | — | LOSS |
-| Seattle Seahawks @ Philadelphia Eagles | HOME · MyBookie.ag | 420 | -3.482 pp | — | — | PENDING |
-| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.650 pp | — | — | PENDING |
-| New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.464 pp | — | — | PENDING |
+| Seattle Seahawks @ Philadelphia Eagles | HOME · MyBookie.ag | 420 | -3.482 pp | — | — | LOSS |
+| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.582 pp | — | — | PENDING |
+| New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -1.149 pp | — | — | PENDING |
 | New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | +0.113 pp | — | — | PENDING |
-| Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +2.231 pp | — | — | PENDING |
-| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.362 pp | — | — | PENDING |
+| Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +2.055 pp | — | — | PENDING |
+| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.338 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **33**, wins: **7**
-- Flat-one-unit hypothetical profit: **-6.550 units**
-- Flat-one-unit ROI on verified finals only: **-19.85%**
+- Settled selections: **34**, wins: **7**
+- Flat-one-unit hypothetical profit: **-7.550 units**
+- Flat-one-unit ROI on verified finals only: **-22.21%**
 
 ## Audit rules and limitations
 

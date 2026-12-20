@@ -1,6 +1,6 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-19T23:07:34.940154+00:00`
+Updated: `2026-12-20T05:11:58.284150+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
@@ -8,7 +8,7 @@ Updated: `2026-12-19T23:07:34.940154+00:00`
 - Total locked observations: **39**
 - With near-kickoff reference: **17**
 - With same-book near-kickoff price: **17**
-- With verified finals: **33**
+- With verified finals: **34**
 
 ## Precommitted selection rule
 
@@ -49,7 +49,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Los Angeles Rams @ San Francisco 49ers | AWAY | BetRivers (+230) | 31.11% | +2.67% | 30.06% | -0.81% | — | — | VERIFIED_FINAL |
 | New York Giants @ Seattle Seahawks | AWAY | FanDuel (+295) | 25.98% | +2.62% | 24.27% | -4.15% | — | — | VERIFIED_FINAL |
 | San Francisco 49ers @ Los Angeles Chargers | HOME | BetRivers (+650) | 14.68% | +10.07% | 12.37% | -7.24% | — | — | VERIFIED_FINAL |
-| Seattle Seahawks @ Philadelphia Eagles | HOME | MyBookie.ag (+420) | 19.79% | +2.89% | 17.96% | -6.63% | — | — | PENDING |
+| Seattle Seahawks @ Philadelphia Eagles | HOME | MyBookie.ag (+420) | 19.79% | +2.89% | 17.96% | -6.63% | — | — | VERIFIED_FINAL |
 | Miami Dolphins @ Green Bay Packers | AWAY | FanDuel (+730) | 12.83% | +6.51% | 10.39% | -13.75% | — | — | PENDING |
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY | DraftKings (+267) | 28.05% | +2.94% | 26.53% | -2.63% | — | — | PENDING |
 | New York Jets @ Arizona Cardinals | HOME | FanDuel (+205) | 33.63% | +2.58% | 32.47% | -0.95% | — | — | PENDING |
@@ -58,7 +58,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-19.85%** over 33 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-22.21%** over 34 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 

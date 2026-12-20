@@ -1,16 +1,16 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-19T23:07:34+00:00`
+Generated: `2026-12-20T05:11:57+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
 ## Pipeline summary
 
-- Odds files read: **40**
-- Pregame games with at least 4 fresh books: **102**
+- Odds files read: **41**
+- Pregame games with at least 4 fresh books: **103**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **35**
-- Games with verified results supplied: **73**
+- Games with verified results supplied: **75**
 
 ## Pregame baseline and movement
 
@@ -91,19 +91,19 @@ Generated: `2026-12-19T23:07:34+00:00`
 | San Francisco 49ers @ Los Angeles Chargers | 2026-12-18T01:15 | 11.94% | 19.23% | +7.289 | BetRivers (+750) | DraftKings (-1060) | NO |
 | Seattle Seahawks @ Philadelphia Eagles | 2026-12-19T22:00 | 22.88% | 16.30% | -6.573 | BetRivers (+340) | FanDuel (-370) | NO |
 | Chicago Bears @ Buffalo Bills | 2026-12-20T01:20 | 53.02% | 62.11% | +9.093 | FanDuel (-122) | BetRivers (+107) | YES |
-| Cincinnati Bengals @ Carolina Panthers | 2026-12-20T18:00 | 38.41% | 37.90% | -0.507 | FanDuel (+158) | DraftKings (-175) | NO |
-| Cleveland Browns @ New York Giants | 2026-12-20T18:00 | 55.60% | 58.98% | +3.380 | FanDuel (-134) | DraftKings (+123) | NO |
-| Jacksonville Jaguars @ Houston Texans | 2026-12-20T18:00 | 46.01% | 64.65% | +18.641 | FanDuel (+114) | DraftKings (-123) | NO |
-| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20T18:00 | 58.72% | 57.11% | -1.608 | DraftKings (-152) | BetMGM (+135) | NO |
-| Indianapolis Colts @ Tennessee Titans | 2026-12-20T18:00 | 52.27% | 48.64% | -3.630 | FanDuel (-116) | DraftKings (+105) | NO |
-| Atlanta Falcons @ Washington Commanders | 2026-12-20T18:00 | 67.99% | 68.89% | +0.907 | DraftKings (-227) | FanDuel (+210) | NO |
-| Miami Dolphins @ Green Bay Packers | 2026-12-20T18:00 | 87.46% | 86.52% | -0.946 | FanDuel (-1000) | DraftKings (+680) | NO |
-| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20T18:00 | 71.68% | 72.41% | +0.734 | FanDuel (-290) | DraftKings (+255) | NO |
+| Cincinnati Bengals @ Carolina Panthers | 2026-12-20T18:00 | 38.41% | 38.60% | +0.189 | FanDuel (+158) | DraftKings (-175) | NO |
+| Cleveland Browns @ New York Giants | 2026-12-20T18:00 | 55.60% | 58.72% | +3.117 | FanDuel (-134) | DraftKings (+123) | NO |
+| Jacksonville Jaguars @ Houston Texans | 2026-12-20T18:00 | 46.01% | 64.89% | +18.880 | FanDuel (+114) | DraftKings (-123) | NO |
+| Baltimore Ravens @ Pittsburgh Steelers | 2026-12-20T18:00 | 58.72% | 57.07% | -1.648 | DraftKings (-152) | BetMGM (+135) | NO |
+| Indianapolis Colts @ Tennessee Titans | 2026-12-20T18:00 | 52.27% | 49.73% | -2.535 | FanDuel (-116) | DraftKings (+105) | NO |
+| Atlanta Falcons @ Washington Commanders | 2026-12-20T18:00 | 67.99% | 68.89% | +0.904 | DraftKings (-227) | FanDuel (+210) | NO |
+| Miami Dolphins @ Green Bay Packers | 2026-12-20T18:00 | 87.46% | 86.59% | -0.878 | FanDuel (-1000) | DraftKings (+680) | NO |
+| New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20T18:00 | 71.68% | 73.10% | +1.420 | FanDuel (-290) | DraftKings (+255) | NO |
 | New York Jets @ Arizona Cardinals | 2026-12-20T21:05 | 38.51% | 33.74% | -4.761 | FanDuel (+158) | DraftKings (-175) | NO |
-| Dallas Cowboys @ Los Angeles Rams | 2026-12-20T21:25 | 70.15% | 64.29% | -5.864 | DraftKings (-250) | FanDuel (+230) | NO |
-| Denver Broncos @ Las Vegas Raiders | 2026-12-20T21:25 | 33.10% | 27.42% | -5.671 | FanDuel (+194) | DraftKings (-228) | NO |
-| Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 65.32% | +9.856 | DraftKings (-135) | FanDuel (+120) | NO |
-| New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 83.14% | +1.066 | FanDuel (-500) | DraftKings (+496) | NO |
+| Dallas Cowboys @ Los Angeles Rams | 2026-12-20T21:25 | 70.15% | 64.46% | -5.688 | DraftKings (-250) | FanDuel (+230) | NO |
+| Denver Broncos @ Las Vegas Raiders | 2026-12-20T21:25 | 33.10% | 27.59% | -5.509 | FanDuel (+194) | DraftKings (-228) | NO |
+| Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 65.07% | +9.602 | DraftKings (-135) | FanDuel (+120) | NO |
+| New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 83.11% | +1.042 | FanDuel (-500) | DraftKings (+496) | NO |
 | Houston Texans @ Philadelphia Eagles | 2026-12-25T01:15 | 27.93% | 28.25% | +0.327 | DraftKings (+250) | FanDuel (-280) | NO |
 | Green Bay Packers @ Chicago Bears | 2026-12-25T18:00 | 67.69% | 67.04% | -0.643 | MyBookie.ag (-224) | FanDuel (+205) | NO |
 | Buffalo Bills @ Denver Broncos | 2026-12-25T21:30 | 41.85% | 41.76% | -0.086 | DraftKings (+131) | FanDuel (-152) | NO |
@@ -117,14 +117,15 @@ Generated: `2026-12-19T23:07:34+00:00`
 | Arizona Cardinals @ New Orleans Saints | 2026-12-27T18:00 | 59.97% | 59.97% | +0.000 | FanDuel (-164) | DraftKings (+149) | NO |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27T18:00 | 36.46% | 36.46% | +0.000 | FanDuel (+168) | DraftKings (-192) | NO |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27T18:00 | 36.20% | 36.28% | +0.081 | FanDuel (+172) | DraftKings (-191) | NO |
-| San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 43.36% | 43.36% | +0.000 | DraftKings (+124) | FanDuel (-142) | NO |
+| San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 43.36% | 43.03% | -0.333 | DraftKings (+124) | FanDuel (-142) | NO |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-28T01:20 | 37.52% | 37.52% | +0.000 | FanDuel (+172) | DraftKings (-181) | NO |
 
 ## Outcome validation
 
-- Evaluated games: **73**
-- Market baseline Brier score: **0.1982** (lower is better)
-- Market baseline log loss: **0.5784** (lower is better)
-- Market baseline winner accuracy: **67.1%**
+- Evaluated games: **75**
+- Market baseline Brier score: **0.1966** (lower is better)
+- Market baseline log loss: **0.5749** (lower is better)
+- Market baseline winner accuracy: **68.0%**
 
 This is a market baseline, **not** an independently trained predictive model.
 
