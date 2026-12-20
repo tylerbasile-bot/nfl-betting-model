@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-20T18:31:21.592433+00:00`
+Updated: `2026-12-20T23:39:36.027687+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -11,7 +11,7 @@ Updated: `2026-12-20T18:31:21.592433+00:00`
 - With later selected-sportsbook observation: **39**
 - With five-book observation within 3h of kickoff: **19**
 - With selected-sportsbook observation within 3h of kickoff: **19**
-- With independently verified final outcomes: **34**
+- With independently verified final outcomes: **36**
 
 ## Frozen selections and follow-up
 
@@ -51,17 +51,17 @@ Updated: `2026-12-20T18:31:21.592433+00:00`
 | New York Giants @ Seattle Seahawks | AWAY · FanDuel | 295 | -4.805 pp | — | — | LOSS |
 | San Francisco 49ers @ Los Angeles Chargers | HOME · BetRivers | 650 | +4.555 pp | — | — | LOSS |
 | Seattle Seahawks @ Philadelphia Eagles | HOME · MyBookie.ag | 420 | -3.482 pp | — | — | LOSS |
-| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.396 pp | — | — | PENDING |
-| New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.489 pp | — | — | PENDING |
+| Miami Dolphins @ Green Bay Packers | AWAY · FanDuel | 730 | +0.396 pp | — | — | LOSS |
+| New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.489 pp | — | — | WIN |
 | New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | +0.557 pp | +0.557 pp | +1.935 pp | PENDING |
 | Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +1.875 pp | +1.875 pp | +3.978 pp | PENDING |
-| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.051 pp | — | — | PENDING |
+| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.067 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **34**, wins: **7**
-- Flat-one-unit hypothetical profit: **-7.550 units**
-- Flat-one-unit ROI on verified finals only: **-22.21%**
+- Settled selections: **36**, wins: **8**
+- Flat-one-unit hypothetical profit: **-5.880 units**
+- Flat-one-unit ROI on verified finals only: **-16.33%**
 
 ## Audit rules and limitations
 

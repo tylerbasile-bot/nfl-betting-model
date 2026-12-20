@@ -1,6 +1,6 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-20T18:31:20+00:00`
+Generated: `2026-12-20T23:39:35+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
@@ -9,8 +9,8 @@ Generated: `2026-12-20T18:31:20+00:00`
 - Odds files read: **41**
 - Pregame games with at least 4 fresh books: **103**
 - Quotes rejected due to malformed fields or prices: **0**
-- Games with an observed quote within 3 hours of kickoff after the initial snapshot: **38**
-- Games with verified results supplied: **75**
+- Games with an observed quote within 3 hours of kickoff after the initial snapshot: **39**
+- Games with verified results supplied: **82**
 
 ## Pregame baseline and movement
 
@@ -102,8 +102,8 @@ Generated: `2026-12-20T18:31:20+00:00`
 | New York Jets @ Arizona Cardinals | 2026-12-20T21:05 | 38.51% | 34.19% | -4.317 | FanDuel (+158) | DraftKings (-175) | YES |
 | Dallas Cowboys @ Los Angeles Rams | 2026-12-20T21:25 | 70.15% | 64.64% | -5.508 | DraftKings (-250) | FanDuel (+230) | YES |
 | Denver Broncos @ Las Vegas Raiders | 2026-12-20T21:25 | 33.10% | 27.78% | -5.312 | FanDuel (+194) | DraftKings (-228) | YES |
-| Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 63.01% | +7.542 | DraftKings (-135) | FanDuel (+120) | NO |
-| New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 82.82% | +0.755 | FanDuel (-500) | DraftKings (+496) | NO |
+| Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 63.45% | +7.985 | DraftKings (-135) | FanDuel (+120) | YES |
+| New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 82.84% | +0.771 | FanDuel (-500) | DraftKings (+496) | NO |
 | Houston Texans @ Philadelphia Eagles | 2026-12-25T01:15 | 27.93% | 28.25% | +0.327 | DraftKings (+250) | FanDuel (-280) | NO |
 | Green Bay Packers @ Chicago Bears | 2026-12-25T18:00 | 67.69% | 67.04% | -0.643 | MyBookie.ag (-224) | FanDuel (+205) | NO |
 | Buffalo Bills @ Denver Broncos | 2026-12-25T21:30 | 41.85% | 41.76% | -0.086 | DraftKings (+131) | FanDuel (-152) | NO |
@@ -122,10 +122,10 @@ Generated: `2026-12-20T18:31:20+00:00`
 
 ## Outcome validation
 
-- Evaluated games: **75**
-- Market baseline Brier score: **0.1966** (lower is better)
-- Market baseline log loss: **0.5749** (lower is better)
-- Market baseline winner accuracy: **68.0%**
+- Evaluated games: **82**
+- Market baseline Brier score: **0.2043** (lower is better)
+- Market baseline log loss: **0.5910** (lower is better)
+- Market baseline winner accuracy: **67.1%**
 
 This is a market baseline, **not** an independently trained predictive model.
 
