@@ -1,6 +1,6 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-20T12:29:01+00:00`
+Generated: `2026-12-20T18:31:20+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
@@ -9,7 +9,7 @@ Generated: `2026-12-20T12:29:01+00:00`
 - Odds files read: **41**
 - Pregame games with at least 4 fresh books: **103**
 - Quotes rejected due to malformed fields or prices: **0**
-- Games with an observed quote within 3 hours of kickoff after the initial snapshot: **35**
+- Games with an observed quote within 3 hours of kickoff after the initial snapshot: **38**
 - Games with verified results supplied: **75**
 
 ## Pregame baseline and movement
@@ -99,11 +99,11 @@ Generated: `2026-12-20T12:29:01+00:00`
 | Atlanta Falcons @ Washington Commanders | 2026-12-20T18:00 | 67.99% | 68.89% | +0.904 | DraftKings (-227) | FanDuel (+210) | NO |
 | Miami Dolphins @ Green Bay Packers | 2026-12-20T18:00 | 87.46% | 86.77% | -0.692 | FanDuel (-1000) | DraftKings (+680) | NO |
 | New Orleans Saints @ Tampa Bay Buccaneers | 2026-12-20T18:00 | 71.68% | 72.44% | +0.759 | FanDuel (-290) | DraftKings (+255) | NO |
-| New York Jets @ Arizona Cardinals | 2026-12-20T21:05 | 38.51% | 33.51% | -4.995 | FanDuel (+158) | DraftKings (-175) | NO |
-| Dallas Cowboys @ Los Angeles Rams | 2026-12-20T21:25 | 70.15% | 64.46% | -5.688 | DraftKings (-250) | FanDuel (+230) | NO |
-| Denver Broncos @ Las Vegas Raiders | 2026-12-20T21:25 | 33.10% | 27.87% | -5.221 | FanDuel (+194) | DraftKings (-228) | NO |
-| Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 64.65% | +9.184 | DraftKings (-135) | FanDuel (+120) | NO |
-| New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 83.29% | +1.217 | FanDuel (-500) | DraftKings (+496) | NO |
+| New York Jets @ Arizona Cardinals | 2026-12-20T21:05 | 38.51% | 34.19% | -4.317 | FanDuel (+158) | DraftKings (-175) | YES |
+| Dallas Cowboys @ Los Angeles Rams | 2026-12-20T21:25 | 70.15% | 64.64% | -5.508 | DraftKings (-250) | FanDuel (+230) | YES |
+| Denver Broncos @ Las Vegas Raiders | 2026-12-20T21:25 | 33.10% | 27.78% | -5.312 | FanDuel (+194) | DraftKings (-228) | YES |
+| Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 63.01% | +7.542 | DraftKings (-135) | FanDuel (+120) | NO |
+| New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 82.82% | +0.755 | FanDuel (-500) | DraftKings (+496) | NO |
 | Houston Texans @ Philadelphia Eagles | 2026-12-25T01:15 | 27.93% | 28.25% | +0.327 | DraftKings (+250) | FanDuel (-280) | NO |
 | Green Bay Packers @ Chicago Bears | 2026-12-25T18:00 | 67.69% | 67.04% | -0.643 | MyBookie.ag (-224) | FanDuel (+205) | NO |
 | Buffalo Bills @ Denver Broncos | 2026-12-25T21:30 | 41.85% | 41.76% | -0.086 | DraftKings (+131) | FanDuel (-152) | NO |

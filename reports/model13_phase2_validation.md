@@ -1,6 +1,6 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-20T12:29:02.393109+00:00`
+Generated UTC: `2026-12-20T18:31:21.803053+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
@@ -8,18 +8,18 @@ Generated UTC: `2026-12-20T12:29:02.393109+00:00`
 
 - Frozen prospective selections: **39/100** (planning target, not a sufficient statistical sample guarantee).
 - Independently verified results: **34**.
-- Games with kickoff reached: **34**; games not yet kicked off: **5**.
+- Games with kickoff reached: **36**; games not yet kicked off: **3**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
 ## 2. Market validation coverage
 
 - Later five-book market references: **39/39**.
 - Later selected-book quotes: **39/39**.
-- Near-kickoff (<=3h) five-book references: **17/39**.
-- Near-kickoff selected-book quotes: **17/39**.
-- Matured games missing a near-kickoff market quote: **17/34**.
-- Observed near-kickoff market shift mean: **-0.483 percentage points** (n=17).
-- Observed same-book near-kickoff implied-price shift mean: **+1.221 percentage points** (n=17).
+- Near-kickoff (<=3h) five-book references: **19/39**.
+- Near-kickoff selected-book quotes: **19/39**.
+- Matured games missing a near-kickoff market quote: **19/36**.
+- Observed near-kickoff market shift mean: **-0.304 percentage points** (n=19).
+- Observed same-book near-kickoff implied-price shift mean: **+1.403 percentage points** (n=19).
 - These measures are market-price movement proxies, **not** certified closing-line value.
 
 ## 3. Execution/availability evidence
@@ -63,7 +63,7 @@ personal financial data, or identifying screenshots in the repository.
 
 - Candidates with audit warnings: **0**.
 - Candidates awaiting verified finals: **5**.
-- Candidates missing near-kickoff market observations: **22**.
+- Candidates missing near-kickoff market observations: **20**.
 - Candidates without independent execution confirmation: **39**.
 
 The live Model 13 selection rule remains unchanged. Do not use this dashboard as a wagering signal.
