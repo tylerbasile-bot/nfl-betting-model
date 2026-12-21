@@ -1,13 +1,13 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-21T15:37:57.353665+00:00`
+Updated: `2026-12-21T23:04:47.952441+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **1**
+- New frozen candidate observations: **0**
 - Total locked observations: **43**
-- With near-kickoff reference: **19**
-- With same-book near-kickoff price: **19**
+- With near-kickoff reference: **20**
+- With same-book near-kickoff price: **20**
 - With verified finals: **38**
 
 ## Precommitted selection rule
@@ -54,7 +54,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY | DraftKings (+267) | 28.05% | +2.94% | 26.53% | -2.63% | — | — | VERIFIED_FINAL |
 | New York Jets @ Arizona Cardinals | HOME | FanDuel (+205) | 33.63% | +2.58% | 32.47% | -0.95% | +0.557 pp | +1.935 pp | VERIFIED_FINAL |
 | Dallas Cowboys @ Los Angeles Rams | AWAY | FanDuel (+205) | 33.48% | +2.12% | 32.38% | -1.23% | +1.875 pp | +3.978 pp | VERIFIED_FINAL |
-| New England Patriots @ Kansas City Chiefs | AWAY | MyBookie.ag (+500) | 17.23% | +3.36% | 15.14% | -9.15% | — | — | PENDING |
+| New England Patriots @ Kansas City Chiefs | AWAY | MyBookie.ag (+500) | 17.23% | +3.36% | 15.14% | -9.15% | -0.949 pp | +0.634 pp | PENDING |
 | Houston Texans @ Philadelphia Eagles | HOME | BetRivers (+280) | 27.59% | +4.83% | 26.37% | +0.20% | — | — | PENDING |
 | Los Angeles Rams @ Seattle Seahawks | AWAY | Bovada (+210) | 33.10% | +2.61% | 32.03% | -0.72% | — | — | PENDING |
 | Cincinnati Bengals @ Indianapolis Colts | HOME | DraftKings (+321) | 25.44% | +7.11% | 23.85% | +0.42% | — | — | PENDING |
