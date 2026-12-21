@@ -1,14 +1,14 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-21T05:49:21.057272+00:00`
+Updated: `2026-12-21T15:37:57.706242+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **42**
-- With any later five-book fresh market observation: **39**
-- With later selected-sportsbook observation: **39**
+- Frozen prospective selections: **43**
+- With any later five-book fresh market observation: **42**
+- With later selected-sportsbook observation: **42**
 - With five-book observation within 3h of kickoff: **19**
 - With selected-sportsbook observation within 3h of kickoff: **19**
 - With independently verified final outcomes: **38**
@@ -55,10 +55,11 @@ Updated: `2026-12-21T05:49:21.057272+00:00`
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.489 pp | — | — | WIN |
 | New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | +0.557 pp | +0.557 pp | +1.935 pp | LOSS |
 | Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +1.875 pp | +1.875 pp | +3.978 pp | LOSS |
-| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.338 pp | — | — | PENDING |
-| Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | — | — | — | PENDING |
-| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | — | — | — | PENDING |
-| Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | — | — | — | PENDING |
+| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | +0.191 pp | — | — | PENDING |
+| Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | -0.869 pp | — | — | PENDING |
+| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +2.615 pp | — | — | PENDING |
+| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | — | — | — | PENDING |
+| Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.557 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
