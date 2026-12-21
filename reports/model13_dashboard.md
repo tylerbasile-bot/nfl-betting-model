@@ -1,14 +1,14 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-20T23:39:35.472530+00:00`
+Updated: `2026-12-21T05:49:20.325286+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **39**
+- New frozen candidate observations: **3**
+- Total locked observations: **42**
 - With near-kickoff reference: **19**
 - With same-book near-kickoff price: **19**
-- With verified finals: **36**
+- With verified finals: **38**
 
 ## Precommitted selection rule
 
@@ -52,13 +52,16 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Seattle Seahawks @ Philadelphia Eagles | HOME | MyBookie.ag (+420) | 19.79% | +2.89% | 17.96% | -6.63% | — | — | VERIFIED_FINAL |
 | Miami Dolphins @ Green Bay Packers | AWAY | FanDuel (+730) | 12.83% | +6.51% | 10.39% | -13.75% | — | — | VERIFIED_FINAL |
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY | DraftKings (+267) | 28.05% | +2.94% | 26.53% | -2.63% | — | — | VERIFIED_FINAL |
-| New York Jets @ Arizona Cardinals | HOME | FanDuel (+205) | 33.63% | +2.58% | 32.47% | -0.95% | +0.557 pp | +1.935 pp | PENDING |
-| Dallas Cowboys @ Los Angeles Rams | AWAY | FanDuel (+205) | 33.48% | +2.12% | 32.38% | -1.23% | +1.875 pp | +3.978 pp | PENDING |
+| New York Jets @ Arizona Cardinals | HOME | FanDuel (+205) | 33.63% | +2.58% | 32.47% | -0.95% | +0.557 pp | +1.935 pp | VERIFIED_FINAL |
+| Dallas Cowboys @ Los Angeles Rams | AWAY | FanDuel (+205) | 33.48% | +2.12% | 32.38% | -1.23% | +1.875 pp | +3.978 pp | VERIFIED_FINAL |
 | New England Patriots @ Kansas City Chiefs | AWAY | MyBookie.ag (+500) | 17.23% | +3.36% | 15.14% | -9.15% | — | — | PENDING |
+| Houston Texans @ Philadelphia Eagles | HOME | BetRivers (+280) | 27.59% | +4.83% | 26.37% | +0.20% | — | — | PENDING |
+| Los Angeles Rams @ Seattle Seahawks | AWAY | Bovada (+210) | 33.10% | +2.61% | 32.03% | -0.72% | — | — | PENDING |
+| Los Angeles Chargers @ Miami Dolphins | HOME | Bovada (+190) | 35.35% | +2.51% | 34.28% | -0.58% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-16.33%** over 36 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-20.74%** over 38 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 
