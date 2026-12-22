@@ -1,17 +1,17 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-22T00:59:09.146566+00:00`
+Updated: `2026-12-22T06:48:40.112534+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **43**
+- Frozen prospective selections: **44**
 - With any later five-book fresh market observation: **43**
 - With later selected-sportsbook observation: **43**
 - With five-book observation within 3h of kickoff: **20**
 - With selected-sportsbook observation within 3h of kickoff: **20**
-- With independently verified final outcomes: **38**
+- With independently verified final outcomes: **39**
 
 ## Frozen selections and follow-up
 
@@ -55,17 +55,18 @@ Updated: `2026-12-22T00:59:09.146566+00:00`
 | New Orleans Saints @ Tampa Bay Buccaneers | AWAY · DraftKings | 267 | -0.489 pp | — | — | WIN |
 | New York Jets @ Arizona Cardinals | HOME · FanDuel | 205 | +0.557 pp | +0.557 pp | +1.935 pp | LOSS |
 | Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +1.875 pp | +1.875 pp | +3.978 pp | LOSS |
-| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.662 pp | -0.662 pp | +1.716 pp | PENDING |
-| Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | -2.550 pp | — | — | PENDING |
-| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +2.278 pp | — | — | PENDING |
-| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | +0.648 pp | — | — | PENDING |
+| New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.662 pp | -0.662 pp | +1.716 pp | WIN |
+| Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | -2.305 pp | — | — | PENDING |
+| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +2.615 pp | — | — | PENDING |
+| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | +0.760 pp | — | — | PENDING |
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.729 pp | — | — | PENDING |
+| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | — | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **38**, wins: **8**
-- Flat-one-unit hypothetical profit: **-7.880 units**
-- Flat-one-unit ROI on verified finals only: **-20.74%**
+- Settled selections: **39**, wins: **9**
+- Flat-one-unit hypothetical profit: **-2.880 units**
+- Flat-one-unit ROI on verified finals only: **-7.38%**
 
 ## Audit rules and limitations
 

@@ -1,8 +1,1 @@
 previous_observed_utc,current_observed_utc,season,week,team,player_id,player_name,position,group,change_type,prior_report_status,current_report_status,prior_practice_status,current_practice_status,source_date_modified
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,KC,00-0036557,Jaylon Moore,T,OL,REPORTED_STATUS_CHANGED,,Questionable,Limited Participation in Practice,Limited Participation in Practice,
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,NE,00-0041541,Caleb Lomu,T,OL,REPORTED_STATUS_CHANGED,,Out,Did Not Participate In Practice,Did Not Participate In Practice,
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,NE,00-0034417,Matt Pryor,G,OL,REPORTED_STATUS_CHANGED,,,Limited Participation in Practice,Full Participation in Practice,
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,NE,00-0031330,Morgan Moses,T,OL,REPORTED_STATUS_CHANGED,,,Limited Participation in Practice,Full Participation in Practice,
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,NE,00-0040699,Will Campbell,T,OL,REPORTED_STATUS_CHANGED,,,Limited Participation in Practice,Full Participation in Practice,
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,NE,00-0039851,Drake Maye,QB,QB,REPORTED_STATUS_CHANGED,,Out,Did Not Participate In Practice,Did Not Participate In Practice,
-2026-12-20T05:11:56.763216+00:00,2026-12-21T05:49:18.172161+00:00,2026,15,NE,00-0038476,Tommy DeVito,QB,QB,REPORTED_STATUS_CHANGED,,Questionable,Limited Participation in Practice,Limited Participation in Practice,
