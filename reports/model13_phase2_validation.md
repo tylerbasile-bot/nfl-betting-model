@@ -1,6 +1,6 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-21T23:04:48.569172+00:00`
+Generated UTC: `2026-12-22T00:59:09.281521+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
@@ -18,8 +18,8 @@ Generated UTC: `2026-12-21T23:04:48.569172+00:00`
 - Near-kickoff (<=3h) five-book references: **20/43**.
 - Near-kickoff selected-book quotes: **20/43**.
 - Matured games missing a near-kickoff market quote: **19/38**.
-- Observed near-kickoff market shift mean: **-0.337 percentage points** (n=20).
-- Observed same-book near-kickoff implied-price shift mean: **+1.365 percentage points** (n=20).
+- Observed near-kickoff market shift mean: **-0.322 percentage points** (n=20).
+- Observed same-book near-kickoff implied-price shift mean: **+1.419 percentage points** (n=20).
 - These measures are market-price movement proxies, **not** certified closing-line value.
 
 ## 3. Execution/availability evidence
