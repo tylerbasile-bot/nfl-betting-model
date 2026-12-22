@@ -1,6 +1,6 @@
 # QB & Offensive-Line Injury Watch
 
-Generated: `2026-12-22T06:48:38.797974+00:00`
+Generated: `2026-12-22T15:55:41.956828+00:00`
 
 > Observation-only. No starter classification, game-day availability prediction, or positive-EV signal.
 
