@@ -1,12 +1,12 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-22T21:30:54+00:00`
+Generated: `2026-12-23T02:29:48+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
 ## Pipeline summary
 
-- Odds files read: **43**
+- Odds files read: **44**
 - Pregame games with at least 4 fresh books: **104**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **40**
@@ -105,20 +105,20 @@ Generated: `2026-12-22T21:30:54+00:00`
 | Detroit Lions @ Minnesota Vikings | 2026-12-21T01:20 | 55.47% | 63.45% | +7.985 | DraftKings (-135) | FanDuel (+120) | YES |
 | New England Patriots @ Kansas City Chiefs | 2026-12-22T01:15 | 82.07% | 83.44% | +1.365 | FanDuel (-500) | DraftKings (+496) | YES |
 | Houston Texans @ Philadelphia Eagles | 2026-12-25T01:15 | 27.93% | 24.73% | -3.202 | DraftKings (+250) | FanDuel (-280) | NO |
-| Green Bay Packers @ Chicago Bears | 2026-12-25T18:00 | 67.69% | 64.09% | -3.597 | MyBookie.ag (-224) | FanDuel (+205) | NO |
-| Buffalo Bills @ Denver Broncos | 2026-12-25T21:30 | 41.85% | 39.37% | -2.478 | DraftKings (+131) | FanDuel (-152) | NO |
-| Los Angeles Rams @ Seattle Seahawks | 2026-12-26T01:15 | 65.94% | 63.38% | -2.562 | FanDuel (-210) | DraftKings (+192) | NO |
-| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26T21:30 | 19.47% | 25.53% | +6.060 | FanDuel (+410) | DraftKings (-479) | NO |
-| Washington Commanders @ Minnesota Vikings | 2026-12-27T01:00 | 71.46% | 73.80% | +2.338 | BetRivers (-265) | FanDuel (+240) | NO |
+| Green Bay Packers @ Chicago Bears | 2026-12-25T18:00 | 67.69% | 62.20% | -5.485 | MyBookie.ag (-224) | FanDuel (+205) | NO |
+| Buffalo Bills @ Denver Broncos | 2026-12-25T21:30 | 41.85% | 39.17% | -2.675 | DraftKings (+131) | FanDuel (-152) | NO |
+| Los Angeles Rams @ Seattle Seahawks | 2026-12-26T01:15 | 65.94% | 63.45% | -2.485 | FanDuel (-210) | DraftKings (+192) | NO |
+| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26T21:30 | 19.47% | 25.67% | +6.198 | FanDuel (+410) | DraftKings (-479) | NO |
+| Washington Commanders @ Minnesota Vikings | 2026-12-27T01:00 | 71.46% | 73.56% | +2.098 | BetRivers (-265) | FanDuel (+240) | NO |
 | Cleveland Browns @ Baltimore Ravens | 2026-12-27T18:00 | 52.90% | 57.11% | +4.216 | FanDuel (-116) | DraftKings (+109) | NO |
 | Tennessee Titans @ Las Vegas Raiders | 2026-12-27T18:00 | 56.92% | 57.46% | +0.547 | FanDuel (-146) | DraftKings (+124) | NO |
 | New England Patriots @ New York Jets | 2026-12-27T18:00 | 55.71% | 54.67% | -1.041 | DraftKings (-138) | FanDuel (+118) | NO |
-| Carolina Panthers @ Pittsburgh Steelers | 2026-12-27T18:00 | 54.37% | 40.49% | -13.886 | FanDuel (-130) | BetRivers (+120) | NO |
-| Arizona Cardinals @ New Orleans Saints | 2026-12-27T18:00 | 59.97% | 69.87% | +9.900 | FanDuel (-164) | DraftKings (+149) | NO |
+| Carolina Panthers @ Pittsburgh Steelers | 2026-12-27T18:00 | 54.37% | 40.40% | -13.971 | FanDuel (-130) | BetRivers (+120) | NO |
+| Arizona Cardinals @ New Orleans Saints | 2026-12-27T18:00 | 59.97% | 70.11% | +10.140 | FanDuel (-164) | DraftKings (+149) | NO |
 | Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27T18:00 | 36.46% | 42.02% | +5.558 | FanDuel (+168) | DraftKings (-192) | NO |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27T18:00 | 36.20% | 33.87% | -2.330 | FanDuel (+172) | DraftKings (-191) | NO |
 | San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 43.36% | 38.60% | -4.763 | DraftKings (+124) | FanDuel (-142) | NO |
-| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-28T01:20 | 37.52% | 35.04% | -2.480 | FanDuel (+172) | DraftKings (-181) | NO |
+| Jacksonville Jaguars @ Dallas Cowboys | 2026-12-28T01:20 | 37.52% | 34.54% | -2.977 | FanDuel (+172) | DraftKings (-181) | NO |
 | New York Giants @ Detroit Lions | 2026-12-29T01:15 | 71.83% | 69.84% | -1.986 | FanDuel (-295) | DraftKings (+246) | NO |
 
 ## Outcome validation
