@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-25T06:15:51.940383+00:00`
+Updated: `2026-12-25T14:03:13.437165+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -57,9 +57,9 @@ Updated: `2026-12-25T06:15:51.940383+00:00`
 | Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +1.875 pp | +1.875 pp | +3.978 pp | LOSS |
 | New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.662 pp | -0.662 pp | +1.716 pp | WIN |
 | Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | +0.439 pp | +0.439 pp | +1.853 pp | LOSS |
-| Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | +0.284 pp | — | — | PENDING |
+| Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | -0.400 pp | — | — | PENDING |
 | Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +3.448 pp | — | — | PENDING |
-| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -1.985 pp | — | — | PENDING |
+| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -2.077 pp | — | — | PENDING |
 | Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | -0.034 pp | — | — | PENDING |
 | Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -0.862 pp | — | — | PENDING |
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.478 pp | — | — | PENDING |
