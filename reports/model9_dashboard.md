@@ -1,6 +1,6 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-26T00:09:01+00:00`
+Generated: `2026-12-26T06:03:38+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
@@ -10,7 +10,7 @@ Generated: `2026-12-26T00:09:01+00:00`
 - Pregame games with at least 4 fresh books: **120**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **43**
-- Games with verified results supplied: **89**
+- Games with verified results supplied: **91**
 
 ## Pregame baseline and movement
 
@@ -108,20 +108,20 @@ Generated: `2026-12-26T00:09:01+00:00`
 | Green Bay Packers @ Chicago Bears | 2026-12-25T18:00 | 67.69% | 62.56% | -5.130 | MyBookie.ag (-224) | FanDuel (+205) | NO |
 | Buffalo Bills @ Denver Broncos | 2026-12-25T21:30 | 41.85% | 39.29% | -2.554 | DraftKings (+131) | FanDuel (-152) | YES |
 | Los Angeles Rams @ Seattle Seahawks | 2026-12-26T01:15 | 65.94% | 65.07% | -0.867 | FanDuel (-210) | DraftKings (+192) | YES |
-| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26T21:30 | 19.47% | 22.36% | +2.884 | FanDuel (+410) | DraftKings (-479) | NO |
+| Cincinnati Bengals @ Indianapolis Colts | 2026-12-26T21:30 | 19.47% | 22.45% | +2.983 | FanDuel (+410) | DraftKings (-479) | NO |
 | Washington Commanders @ Minnesota Vikings | 2026-12-27T01:00 | 71.46% | 74.02% | +2.562 | BetRivers (-265) | FanDuel (+240) | NO |
-| Cleveland Browns @ Baltimore Ravens | 2026-12-27T18:00 | 52.90% | 59.98% | +7.080 | FanDuel (-116) | DraftKings (+109) | NO |
-| Tennessee Titans @ Las Vegas Raiders | 2026-12-27T18:00 | 56.92% | 58.72% | +1.800 | FanDuel (-146) | DraftKings (+124) | NO |
-| New England Patriots @ New York Jets | 2026-12-27T18:00 | 55.71% | 57.90% | +2.185 | DraftKings (-138) | FanDuel (+118) | NO |
+| Cleveland Browns @ Baltimore Ravens | 2026-12-27T18:00 | 52.90% | 59.91% | +7.013 | FanDuel (-116) | DraftKings (+109) | NO |
+| Tennessee Titans @ Las Vegas Raiders | 2026-12-27T18:00 | 56.92% | 58.63% | +1.713 | FanDuel (-146) | DraftKings (+124) | NO |
+| New England Patriots @ New York Jets | 2026-12-27T18:00 | 55.71% | 57.88% | +2.163 | DraftKings (-138) | FanDuel (+118) | NO |
 | Carolina Panthers @ Pittsburgh Steelers | 2026-12-27T18:00 | 54.37% | 41.18% | -13.196 | FanDuel (-130) | BetRivers (+120) | NO |
 | Arizona Cardinals @ New Orleans Saints | 2026-12-27T18:00 | 59.97% | 70.45% | +10.481 | FanDuel (-164) | DraftKings (+149) | NO |
-| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27T18:00 | 36.46% | 39.89% | +3.433 | FanDuel (+168) | DraftKings (-192) | NO |
+| Tampa Bay Buccaneers @ Atlanta Falcons | 2026-12-27T18:00 | 36.46% | 39.73% | +3.271 | FanDuel (+168) | DraftKings (-192) | NO |
 | Los Angeles Chargers @ Miami Dolphins | 2026-12-27T18:00 | 36.20% | 33.64% | -2.565 | FanDuel (+172) | DraftKings (-191) | NO |
-| San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 43.36% | 41.60% | -1.764 | DraftKings (+124) | FanDuel (-142) | NO |
+| San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 43.36% | 41.70% | -1.659 | DraftKings (+124) | FanDuel (-142) | NO |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-28T01:20 | 37.52% | 34.94% | -2.579 | FanDuel (+172) | DraftKings (-181) | NO |
 | New York Giants @ Detroit Lions | 2026-12-29T01:15 | 71.83% | 70.42% | -1.407 | FanDuel (-295) | DraftKings (+246) | NO |
 | Baltimore Ravens @ Cincinnati Bengals | 2027-01-01T01:15 | 72.47% | 72.47% | +0.000 | FanDuel (-310) | DraftKings (+264) | NO |
-| Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 78.41% | 78.54% | +0.121 | MyBookie.ag (-420) | FanDuel (+360) | NO |
+| Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 78.41% | 78.41% | +0.000 | MyBookie.ag (-420) | FanDuel (+360) | NO |
 | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:00 | 21.39% | 21.49% | +0.100 | FanDuel (+360) | MyBookie.ag (-410) | NO |
 | Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03T18:00 | 34.66% | 34.66% | +0.000 | FanDuel (+180) | DraftKings (-205) | NO |
 | Seattle Seahawks @ Carolina Panthers | 2027-01-03T18:00 | 36.80% | 36.67% | -0.125 | FanDuel (+162) | DraftKings (-192) | NO |
@@ -139,10 +139,10 @@ Generated: `2026-12-26T00:09:01+00:00`
 
 ## Outcome validation
 
-- Evaluated games: **89**
-- Market baseline Brier score: **0.2052** (lower is better)
-- Market baseline log loss: **0.5949** (lower is better)
-- Market baseline winner accuracy: **67.4%**
+- Evaluated games: **91**
+- Market baseline Brier score: **0.2039** (lower is better)
+- Market baseline log loss: **0.5924** (lower is better)
+- Market baseline winner accuracy: **68.1%**
 
 This is a market baseline, **not** an independently trained predictive model.
 

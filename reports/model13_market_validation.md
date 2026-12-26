@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-26T00:09:02.794782+00:00`
+Updated: `2026-12-26T06:03:39.873838+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -11,7 +11,7 @@ Updated: `2026-12-26T00:09:02.794782+00:00`
 - With later selected-sportsbook observation: **47**
 - With five-book observation within 3h of kickoff: **22**
 - With selected-sportsbook observation within 3h of kickoff: **22**
-- With independently verified final outcomes: **41**
+- With independently verified final outcomes: **42**
 
 ## Frozen selections and follow-up
 
@@ -58,18 +58,18 @@ Updated: `2026-12-26T00:09:02.794782+00:00`
 | New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.662 pp | -0.662 pp | +1.716 pp | WIN |
 | Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | +0.439 pp | +0.439 pp | +1.853 pp | LOSS |
 | Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | -0.400 pp | — | — | LOSS |
-| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +1.830 pp | +1.830 pp | +4.507 pp | PENDING |
-| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -3.086 pp | — | — | PENDING |
-| Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | -0.034 pp | — | — | PENDING |
+| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +1.830 pp | +1.830 pp | +4.507 pp | LOSS |
+| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -2.987 pp | — | — | PENDING |
+| Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | +0.034 pp | — | — | PENDING |
 | Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -0.548 pp | — | — | PENDING |
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | PENDING |
 | New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.337 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **41**, wins: **9**
-- Flat-one-unit hypothetical profit: **-4.880 units**
-- Flat-one-unit ROI on verified finals only: **-11.90%**
+- Settled selections: **42**, wins: **9**
+- Flat-one-unit hypothetical profit: **-5.880 units**
+- Flat-one-unit ROI on verified finals only: **-14.00%**
 
 ## Audit rules and limitations
 
