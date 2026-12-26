@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-25T19:55:12.610641+00:00`
+Updated: `2026-12-26T00:09:02.794782+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -9,9 +9,9 @@ Updated: `2026-12-25T19:55:12.610641+00:00`
 - Frozen prospective selections: **47**
 - With any later five-book fresh market observation: **47**
 - With later selected-sportsbook observation: **47**
-- With five-book observation within 3h of kickoff: **21**
-- With selected-sportsbook observation within 3h of kickoff: **21**
-- With independently verified final outcomes: **40**
+- With five-book observation within 3h of kickoff: **22**
+- With selected-sportsbook observation within 3h of kickoff: **22**
+- With independently verified final outcomes: **41**
 
 ## Frozen selections and follow-up
 
@@ -57,19 +57,19 @@ Updated: `2026-12-25T19:55:12.610641+00:00`
 | Dallas Cowboys @ Los Angeles Rams | AWAY · FanDuel | 205 | +1.875 pp | +1.875 pp | +3.978 pp | LOSS |
 | New England Patriots @ Kansas City Chiefs | AWAY · MyBookie.ag | 500 | -0.662 pp | -0.662 pp | +1.716 pp | WIN |
 | Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | +0.439 pp | +0.439 pp | +1.853 pp | LOSS |
-| Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | -0.400 pp | — | — | PENDING |
-| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +3.448 pp | — | — | PENDING |
-| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -2.495 pp | — | — | PENDING |
+| Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | -0.400 pp | — | — | LOSS |
+| Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +1.830 pp | +1.830 pp | +4.507 pp | PENDING |
+| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -3.086 pp | — | — | PENDING |
 | Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | -0.034 pp | — | — | PENDING |
 | Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -0.548 pp | — | — | PENDING |
-| Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.478 pp | — | — | PENDING |
+| Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | PENDING |
 | New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.337 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **40**, wins: **9**
-- Flat-one-unit hypothetical profit: **-3.880 units**
-- Flat-one-unit ROI on verified finals only: **-9.70%**
+- Settled selections: **41**, wins: **9**
+- Flat-one-unit hypothetical profit: **-4.880 units**
+- Flat-one-unit ROI on verified finals only: **-11.90%**
 
 ## Audit rules and limitations
 
