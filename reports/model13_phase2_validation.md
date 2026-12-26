@@ -1,6 +1,6 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-26T18:55:07.765320+00:00`
+Generated UTC: `2026-12-26T23:43:25.822759+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
@@ -8,7 +8,7 @@ Generated UTC: `2026-12-26T18:55:07.765320+00:00`
 
 - Frozen prospective selections: **47/100** (planning target, not a sufficient statistical sample guarantee).
 - Independently verified results: **42**.
-- Games with kickoff reached: **42**; games not yet kicked off: **5**.
+- Games with kickoff reached: **43**; games not yet kicked off: **4**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
 ## 2. Market validation coverage
@@ -17,7 +17,7 @@ Generated UTC: `2026-12-26T18:55:07.765320+00:00`
 - Later selected-book quotes: **47/47**.
 - Near-kickoff (<=3h) five-book references: **23/47**.
 - Near-kickoff selected-book quotes: **23/47**.
-- Matured games missing a near-kickoff market quote: **20/42**.
+- Matured games missing a near-kickoff market quote: **20/43**.
 - Observed near-kickoff market shift mean: **-0.410 percentage points** (n=23).
 - Observed same-book near-kickoff implied-price shift mean: **+1.411 percentage points** (n=23).
 - These measures are market-price movement proxies, **not** certified closing-line value.
