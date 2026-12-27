@@ -1,17 +1,17 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-26T23:43:25.664480+00:00`
+Updated: `2026-12-27T05:54:06.476269+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
-- Frozen prospective selections: **47**
+- Frozen prospective selections: **48**
 - With any later five-book fresh market observation: **47**
 - With later selected-sportsbook observation: **47**
 - With five-book observation within 3h of kickoff: **23**
 - With selected-sportsbook observation within 3h of kickoff: **23**
-- With independently verified final outcomes: **42**
+- With independently verified final outcomes: **43**
 
 ## Frozen selections and follow-up
 
@@ -59,17 +59,18 @@ Updated: `2026-12-26T23:43:25.664480+00:00`
 | Houston Texans @ Philadelphia Eagles | HOME · BetRivers | 280 | +0.439 pp | +0.439 pp | +1.853 pp | LOSS |
 | Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | -0.400 pp | — | — | LOSS |
 | Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +1.830 pp | +1.830 pp | +4.507 pp | LOSS |
-| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -5.264 pp | -5.264 pp | -2.294 pp | PENDING |
-| Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | +0.517 pp | — | — | PENDING |
-| Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -0.609 pp | — | — | PENDING |
+| Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -5.264 pp | -5.264 pp | -2.294 pp | LOSS |
+| Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | +0.823 pp | — | — | PENDING |
+| Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -2.756 pp | — | — | PENDING |
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.478 pp | — | — | PENDING |
-| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.721 pp | — | — | PENDING |
+| Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | — | — | — | PENDING |
+| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.317 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **42**, wins: **9**
-- Flat-one-unit hypothetical profit: **-5.880 units**
-- Flat-one-unit ROI on verified finals only: **-14.00%**
+- Settled selections: **43**, wins: **9**
+- Flat-one-unit hypothetical profit: **-6.880 units**
+- Flat-one-unit ROI on verified finals only: **-16.00%**
 
 ## Audit rules and limitations
 
