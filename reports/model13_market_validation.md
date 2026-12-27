@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-27T13:28:39.018716+00:00`
+Updated: `2026-12-27T18:54:43.318379+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -63,8 +63,8 @@ Updated: `2026-12-27T13:28:39.018716+00:00`
 | Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | +0.346 pp | — | — | PENDING |
 | Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -2.768 pp | — | — | PENDING |
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | PENDING |
-| Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +0.011 pp | — | — | PENDING |
-| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.317 pp | — | — | PENDING |
+| Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +0.338 pp | — | — | PENDING |
+| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.000 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
