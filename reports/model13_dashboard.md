@@ -1,10 +1,10 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-27T05:54:06.047436+00:00`
+Updated: `2026-12-27T13:28:38.773142+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **1**
+- New frozen candidate observations: **0**
 - Total locked observations: **48**
 - With near-kickoff reference: **23**
 - With same-book near-kickoff price: **23**
