@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-27T18:54:43.318379+00:00`
+Updated: `2026-12-27T23:59:33.100074+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -9,9 +9,9 @@ Updated: `2026-12-27T18:54:43.318379+00:00`
 - Frozen prospective selections: **48**
 - With any later five-book fresh market observation: **48**
 - With later selected-sportsbook observation: **48**
-- With five-book observation within 3h of kickoff: **23**
-- With selected-sportsbook observation within 3h of kickoff: **23**
-- With independently verified final outcomes: **43**
+- With five-book observation within 3h of kickoff: **24**
+- With selected-sportsbook observation within 3h of kickoff: **24**
+- With independently verified final outcomes: **46**
 
 ## Frozen selections and follow-up
 
@@ -60,17 +60,17 @@ Updated: `2026-12-27T18:54:43.318379+00:00`
 | Green Bay Packers @ Chicago Bears | AWAY · BetRivers | 170 | -0.400 pp | — | — | LOSS |
 | Los Angeles Rams @ Seattle Seahawks | AWAY · Bovada | 210 | +1.830 pp | +1.830 pp | +4.507 pp | LOSS |
 | Cincinnati Bengals @ Indianapolis Colts | HOME · DraftKings | 321 | -5.264 pp | -5.264 pp | -2.294 pp | LOSS |
-| Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | +0.346 pp | — | — | PENDING |
-| Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -2.768 pp | — | — | PENDING |
-| Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | PENDING |
-| Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +0.338 pp | — | — | PENDING |
-| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | +0.000 pp | — | — | PENDING |
+| Cleveland Browns @ Baltimore Ravens | AWAY · Bovada | 155 | +0.346 pp | — | — | LOSS |
+| Arizona Cardinals @ New Orleans Saints | AWAY · FanDuel | 240 | -2.768 pp | — | — | LOSS |
+| Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | LOSS |
+| Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +1.022 pp | +1.022 pp | +2.831 pp | PENDING |
+| New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | -0.099 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **43**, wins: **9**
-- Flat-one-unit hypothetical profit: **-6.880 units**
-- Flat-one-unit ROI on verified finals only: **-16.00%**
+- Settled selections: **46**, wins: **9**
+- Flat-one-unit hypothetical profit: **-9.880 units**
+- Flat-one-unit ROI on verified finals only: **-21.48%**
 
 ## Audit rules and limitations
 

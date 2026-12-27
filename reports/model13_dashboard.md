@@ -1,14 +1,14 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-27T18:54:42.427689+00:00`
+Updated: `2026-12-27T23:59:32.544135+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
 - New frozen candidate observations: **0**
 - Total locked observations: **48**
-- With near-kickoff reference: **23**
-- With same-book near-kickoff price: **23**
-- With verified finals: **43**
+- With near-kickoff reference: **24**
+- With same-book near-kickoff price: **24**
+- With verified finals: **46**
 
 ## Precommitted selection rule
 
@@ -59,15 +59,15 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Green Bay Packers @ Chicago Bears | AWAY | BetRivers (+170) | 37.84% | +2.18% | 37.18% | +0.38% | — | — | VERIFIED_FINAL |
 | Los Angeles Rams @ Seattle Seahawks | AWAY | Bovada (+210) | 33.10% | +2.61% | 32.03% | -0.72% | +1.830 pp | +4.507 pp | VERIFIED_FINAL |
 | Cincinnati Bengals @ Indianapolis Colts | HOME | DraftKings (+321) | 25.44% | +7.11% | 23.85% | +0.42% | -5.264 pp | -2.294 pp | VERIFIED_FINAL |
-| Cleveland Browns @ Baltimore Ravens | AWAY | Bovada (+155) | 40.06% | +2.15% | 39.43% | +0.54% | — | — | PENDING |
-| Arizona Cardinals @ New Orleans Saints | AWAY | FanDuel (+240) | 30.10% | +2.35% | 28.82% | -2.01% | — | — | PENDING |
-| Los Angeles Chargers @ Miami Dolphins | HOME | Bovada (+190) | 35.35% | +2.51% | 34.28% | -0.58% | — | — | PENDING |
-| Jacksonville Jaguars @ Dallas Cowboys | HOME | FanDuel (+176) | 37.11% | +2.41% | 36.35% | +0.33% | — | — | PENDING |
+| Cleveland Browns @ Baltimore Ravens | AWAY | Bovada (+155) | 40.06% | +2.15% | 39.43% | +0.54% | — | — | VERIFIED_FINAL |
+| Arizona Cardinals @ New Orleans Saints | AWAY | FanDuel (+240) | 30.10% | +2.35% | 28.82% | -2.01% | — | — | VERIFIED_FINAL |
+| Los Angeles Chargers @ Miami Dolphins | HOME | Bovada (+190) | 35.35% | +2.51% | 34.28% | -0.58% | — | — | VERIFIED_FINAL |
+| Jacksonville Jaguars @ Dallas Cowboys | HOME | FanDuel (+176) | 37.11% | +2.41% | 36.35% | +0.33% | +1.022 pp | +2.831 pp | PENDING |
 | New York Giants @ Detroit Lions | AWAY | FanDuel (+250) | 29.24% | +2.34% | 28.09% | -1.67% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-16.00%** over 43 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-21.48%** over 46 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 

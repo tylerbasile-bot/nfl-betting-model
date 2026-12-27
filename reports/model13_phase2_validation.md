@@ -1,13 +1,13 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-27T18:54:43.558526+00:00`
+Generated UTC: `2026-12-27T23:59:33.256750+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
 ## 1. Sample accrual (no forced picks)
 
 - Frozen prospective selections: **48/100** (planning target, not a sufficient statistical sample guarantee).
-- Independently verified results: **43**.
+- Independently verified results: **46**.
 - Games with kickoff reached: **46**; games not yet kicked off: **2**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
@@ -15,11 +15,11 @@ Generated UTC: `2026-12-27T18:54:43.558526+00:00`
 
 - Later five-book market references: **48/48**.
 - Later selected-book quotes: **48/48**.
-- Near-kickoff (<=3h) five-book references: **23/48**.
-- Near-kickoff selected-book quotes: **23/48**.
+- Near-kickoff (<=3h) five-book references: **24/48**.
+- Near-kickoff selected-book quotes: **24/48**.
 - Matured games missing a near-kickoff market quote: **23/46**.
-- Observed near-kickoff market shift mean: **-0.410 percentage points** (n=23).
-- Observed same-book near-kickoff implied-price shift mean: **+1.411 percentage points** (n=23).
+- Observed near-kickoff market shift mean: **-0.351 percentage points** (n=24).
+- Observed same-book near-kickoff implied-price shift mean: **+1.470 percentage points** (n=24).
 - These measures are market-price movement proxies, **not** certified closing-line value.
 
 ## 3. Execution/availability evidence
@@ -39,17 +39,17 @@ personal financial data, or identifying screenshots in the repository.
 
 ## 4. Probability calibration, selected-side reference only
 
-- Mean predicted selected-side win probability (other-book no-vig median): **24.09%**.
-- Actual selected-side win rate: **20.93%**.
-- Selected-side Brier score: **0.15451**.
-- Selected-side log loss: **0.48189**.
-- Calibration gap (actual minus reference mean): **-3.16%**.
+- Mean predicted selected-side win probability (other-book no-vig median): **24.81%**.
+- Actual selected-side win rate: **19.57%**.
+- Selected-side Brier score: **0.15261**.
+- Selected-side log loss: **0.47885**.
+- Calibration gap (actual minus reference mean): **-5.25%**.
 
 | Probability bin | Count | Mean predicted | Observed win rate |
 |---|---:|---:|---:|
 | 0%–20% | 16 | 15.5% | 12.5% |
-| 20%–40% | 25 | 28.2% | 20.0% |
-| 40%–60% | 2 | 42.2% | 100.0% |
+| 20%–40% | 27 | 28.5% | 18.5% |
+| 40%–60% | 3 | 41.5% | 66.7% |
 
 ### Interpretation requirements
 
@@ -62,8 +62,8 @@ personal financial data, or identifying screenshots in the repository.
 ## 5. Data-quality / pending work
 
 - Candidates with audit warnings: **0**.
-- Candidates awaiting verified finals: **5**.
-- Candidates missing near-kickoff market observations: **25**.
+- Candidates awaiting verified finals: **2**.
+- Candidates missing near-kickoff market observations: **24**.
 - Candidates without independent execution confirmation: **48**.
 
 The live Model 13 selection rule remains unchanged. Do not use this dashboard as a wagering signal.
