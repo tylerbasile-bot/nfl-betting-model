@@ -1,14 +1,14 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-27T23:59:32.544135+00:00`
+Updated: `2026-12-28T06:49:14.296936+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **0**
-- Total locked observations: **48**
+- New frozen candidate observations: **6**
+- Total locked observations: **54**
 - With near-kickoff reference: **24**
 - With same-book near-kickoff price: **24**
-- With verified finals: **46**
+- With verified finals: **47**
 
 ## Precommitted selection rule
 
@@ -62,12 +62,18 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Cleveland Browns @ Baltimore Ravens | AWAY | Bovada (+155) | 40.06% | +2.15% | 39.43% | +0.54% | — | — | VERIFIED_FINAL |
 | Arizona Cardinals @ New Orleans Saints | AWAY | FanDuel (+240) | 30.10% | +2.35% | 28.82% | -2.01% | — | — | VERIFIED_FINAL |
 | Los Angeles Chargers @ Miami Dolphins | HOME | Bovada (+190) | 35.35% | +2.51% | 34.28% | -0.58% | — | — | VERIFIED_FINAL |
-| Jacksonville Jaguars @ Dallas Cowboys | HOME | FanDuel (+176) | 37.11% | +2.41% | 36.35% | +0.33% | +1.022 pp | +2.831 pp | PENDING |
+| Jacksonville Jaguars @ Dallas Cowboys | HOME | FanDuel (+176) | 37.11% | +2.41% | 36.35% | +0.33% | +1.022 pp | +2.831 pp | VERIFIED_FINAL |
 | New York Giants @ Detroit Lions | AWAY | FanDuel (+250) | 29.24% | +2.34% | 28.09% | -1.67% | — | — | PENDING |
+| Baltimore Ravens @ Cincinnati Bengals | AWAY | FanDuel (+350) | 23.68% | +6.56% | 22.04% | -0.81% | — | — | PENDING |
+| Kansas City Chiefs @ Los Angeles Chargers | HOME | BetRivers (+360) | 23.81% | +9.52% | 21.76% | +0.12% | — | — | PENDING |
+| Indianapolis Colts @ Cleveland Browns | AWAY | BetRivers (+235) | 31.49% | +5.48% | 30.32% | +1.58% | — | — | PENDING |
+| Philadelphia Eagles @ San Francisco 49ers | AWAY | BetMGM (+1100) | 9.00% | +7.97% | 5.95% | -28.63% | — | — | PENDING |
+| Denver Broncos @ New England Patriots | HOME | BetRivers (+165) | 40.37% | +6.99% | 39.91% | +5.77% | — | — | PENDING |
+| Houston Texans @ Green Bay Packers | AWAY | BetRivers (+180) | 36.92% | +3.38% | 36.01% | +0.82% | — | — | PENDING |
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-21.48%** over 46 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-23.15%** over 47 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 
