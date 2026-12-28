@@ -1,11 +1,11 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-28T06:49:14.296936+00:00`
+Updated: `2026-12-28T19:09:52.051127+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
-- New frozen candidate observations: **6**
-- Total locked observations: **54**
+- New frozen candidate observations: **2**
+- Total locked observations: **56**
 - With near-kickoff reference: **24**
 - With same-book near-kickoff price: **24**
 - With verified finals: **47**
@@ -66,7 +66,9 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | New York Giants @ Detroit Lions | AWAY | FanDuel (+250) | 29.24% | +2.34% | 28.09% | -1.67% | — | — | PENDING |
 | Baltimore Ravens @ Cincinnati Bengals | AWAY | FanDuel (+350) | 23.68% | +6.56% | 22.04% | -0.81% | — | — | PENDING |
 | Kansas City Chiefs @ Los Angeles Chargers | HOME | BetRivers (+360) | 23.81% | +9.52% | 21.76% | +0.12% | — | — | PENDING |
+| Buffalo Bills @ Miami Dolphins | HOME | BetMGM (+1050) | 10.09% | +16.09% | 7.25% | -16.65% | — | — | PENDING |
 | Indianapolis Colts @ Cleveland Browns | AWAY | BetRivers (+235) | 31.49% | +5.48% | 30.32% | +1.58% | — | — | PENDING |
+| Las Vegas Raiders @ Arizona Cardinals | HOME | FanDuel (+240) | 30.53% | +3.79% | 29.30% | -0.38% | — | — | PENDING |
 | Philadelphia Eagles @ San Francisco 49ers | AWAY | BetMGM (+1100) | 9.00% | +7.97% | 5.95% | -28.63% | — | — | PENDING |
 | Denver Broncos @ New England Patriots | HOME | BetRivers (+165) | 40.37% | +6.99% | 39.91% | +5.77% | — | — | PENDING |
 | Houston Texans @ Green Bay Packers | AWAY | BetRivers (+180) | 36.92% | +3.38% | 36.01% | +0.82% | — | — | PENDING |
