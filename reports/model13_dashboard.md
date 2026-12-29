@@ -1,6 +1,6 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-29T03:01:35.745976+00:00`
+Updated: `2026-12-29T12:41:55.291215+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
@@ -8,7 +8,7 @@ Updated: `2026-12-29T03:01:35.745976+00:00`
 - Total locked observations: **56**
 - With near-kickoff reference: **24**
 - With same-book near-kickoff price: **24**
-- With verified finals: **47**
+- With verified finals: **48**
 
 ## Precommitted selection rule
 
@@ -63,7 +63,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Arizona Cardinals @ New Orleans Saints | AWAY | FanDuel (+240) | 30.10% | +2.35% | 28.82% | -2.01% | — | — | VERIFIED_FINAL |
 | Los Angeles Chargers @ Miami Dolphins | HOME | Bovada (+190) | 35.35% | +2.51% | 34.28% | -0.58% | — | — | VERIFIED_FINAL |
 | Jacksonville Jaguars @ Dallas Cowboys | HOME | FanDuel (+176) | 37.11% | +2.41% | 36.35% | +0.33% | +1.022 pp | +2.831 pp | VERIFIED_FINAL |
-| New York Giants @ Detroit Lions | AWAY | FanDuel (+250) | 29.24% | +2.34% | 28.09% | -1.67% | — | — | PENDING |
+| New York Giants @ Detroit Lions | AWAY | FanDuel (+250) | 29.24% | +2.34% | 28.09% | -1.67% | — | — | VERIFIED_FINAL |
 | Baltimore Ravens @ Cincinnati Bengals | AWAY | FanDuel (+350) | 23.68% | +6.56% | 22.04% | -0.81% | — | — | PENDING |
 | Kansas City Chiefs @ Los Angeles Chargers | HOME | BetRivers (+360) | 23.81% | +9.52% | 21.76% | +0.12% | — | — | PENDING |
 | Buffalo Bills @ Miami Dolphins | HOME | BetMGM (+1050) | 10.09% | +16.09% | 7.25% | -16.65% | — | — | PENDING |
@@ -75,7 +75,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 
 ## Outcome evaluation
 
-- Hypothetical one-unit-per-selection ROI: **-23.15%** over 47 finalized selections (not actual executable returns).
+- Hypothetical one-unit-per-selection ROI: **-24.75%** over 48 finalized selections (not actual executable returns).
 
 ## Interpretation and limitations
 
