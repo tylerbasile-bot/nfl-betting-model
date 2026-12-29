@@ -1,6 +1,6 @@
 # Observed QB / Offensive-Line Injury Changes
 
-Generated: `2026-12-29T12:41:53.880417+00:00`
+Generated: `2026-12-29T21:15:44.072662+00:00`
 
 > Observation-only. No prediction of availability or validated positive EV.
 

@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-29T12:41:56.116430+00:00`
+Updated: `2026-12-29T21:15:45.517985+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -65,14 +65,14 @@ Updated: `2026-12-29T12:41:56.116430+00:00`
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | LOSS |
 | Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +1.022 pp | +1.022 pp | +2.831 pp | LOSS |
 | New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | -2.522 pp | — | — | LOSS |
-| Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -1.582 pp | — | — | PENDING |
-| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +1.897 pp | — | — | PENDING |
-| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -1.493 pp | — | — | PENDING |
-| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | +1.763 pp | — | — | PENDING |
-| Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | +0.585 pp | — | — | PENDING |
+| Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -4.568 pp | — | — | PENDING |
+| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | -0.035 pp | — | — | PENDING |
+| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -1.381 pp | — | — | PENDING |
+| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | +1.333 pp | — | — | PENDING |
+| Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | -1.200 pp | — | — | PENDING |
 | Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | -0.539 pp | — | — | PENDING |
-| Denver Broncos @ New England Patriots | HOME · BetRivers | 165 | +0.225 pp | — | — | PENDING |
-| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | -0.201 pp | — | — | PENDING |
+| Denver Broncos @ New England Patriots | HOME · BetRivers | 165 | +0.806 pp | — | — | PENDING |
+| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | +0.196 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
