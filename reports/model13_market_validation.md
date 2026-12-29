@@ -1,14 +1,14 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-28T19:09:52.418209+00:00`
+Updated: `2026-12-29T03:01:36.472960+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
 ## Tracking coverage
 
 - Frozen prospective selections: **56**
-- With any later five-book fresh market observation: **54**
-- With later selected-sportsbook observation: **54**
+- With any later five-book fresh market observation: **56**
+- With later selected-sportsbook observation: **56**
 - With five-book observation within 3h of kickoff: **24**
 - With selected-sportsbook observation within 3h of kickoff: **24**
 - With independently verified final outcomes: **47**
@@ -65,14 +65,14 @@ Updated: `2026-12-28T19:09:52.418209+00:00`
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | LOSS |
 | Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +1.022 pp | +1.022 pp | +2.831 pp | LOSS |
 | New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | -2.522 pp | — | — | PENDING |
-| Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -0.745 pp | — | — | PENDING |
-| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +1.846 pp | — | — | PENDING |
-| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | — | — | — | PENDING |
-| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | +1.094 pp | — | — | PENDING |
-| Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | — | — | — | PENDING |
-| Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | +0.203 pp | — | — | PENDING |
+| Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -1.789 pp | — | — | PENDING |
+| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +1.471 pp | — | — | PENDING |
+| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -1.637 pp | — | — | PENDING |
+| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | +1.169 pp | — | — | PENDING |
+| Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | +0.008 pp | — | — | PENDING |
+| Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | -0.570 pp | — | — | PENDING |
 | Denver Broncos @ New England Patriots | HOME · BetRivers | 165 | -0.000 pp | — | — | PENDING |
-| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | -0.753 pp | — | — | PENDING |
+| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | -0.113 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 

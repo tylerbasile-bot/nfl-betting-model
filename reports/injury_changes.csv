@@ -1,6 +1,1 @@
 previous_observed_utc,current_observed_utc,season,week,team,player_id,player_name,position,group,change_type,prior_report_status,current_report_status,prior_practice_status,current_practice_status,source_date_modified
-2026-12-27T05:54:04.498394+00:00,2026-12-28T06:49:12.666448+00:00,2026,16,DET,00-0041439,Blake Miller,T,OL,REPORTED_STATUS_CHANGED,,Out,Did Not Participate In Practice,Did Not Participate In Practice,
-2026-12-27T05:54:04.498394+00:00,2026-12-28T06:49:12.666448+00:00,2026,16,DET,00-0037414,Devin Cochran,T,OL,REPORTED_STATUS_CHANGED,,Questionable,Limited Participation in Practice,Limited Participation in Practice,
-2026-12-27T05:54:04.498394+00:00,2026-12-28T06:49:12.666448+00:00,2026,16,DET,00-0039362,Giovanni Manu,T,OL,REPORTED_STATUS_CHANGED,,Out,Full Participation in Practice,Full Participation in Practice,
-2026-12-27T05:54:04.498394+00:00,2026-12-28T06:49:12.666448+00:00,2026,16,NYG,00-0036246,Jon Runyan,G,OL,REPORTED_STATUS_CHANGED,,Out,Did Not Participate In Practice,Did Not Participate In Practice,
-2026-12-27T05:54:04.498394+00:00,2026-12-28T06:49:12.666448+00:00,2026,16,NYJ,00-0037255,Dylan Parham,G,OL,REPORTED_STATUS_CHANGED,Questionable,Doubtful,Limited Participation in Practice,Limited Participation in Practice,
