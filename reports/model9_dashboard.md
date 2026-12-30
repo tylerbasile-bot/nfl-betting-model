@@ -1,12 +1,12 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-29T21:15:44+00:00`
+Generated: `2026-12-30T02:44:58+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
 ## Pipeline summary
 
-- Odds files read: **50**
+- Odds files read: **51**
 - Pregame games with at least 4 fresh books: **120**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **47**
@@ -120,22 +120,22 @@ Generated: `2026-12-29T21:15:44+00:00`
 | San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 43.36% | 42.89% | -0.471 | DraftKings (+124) | FanDuel (-142) | YES |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-28T01:20 | 37.52% | 38.13% | +0.605 | FanDuel (+172) | DraftKings (-181) | YES |
 | New York Giants @ Detroit Lions | 2026-12-29T01:15 | 71.83% | 73.28% | +1.453 | FanDuel (-295) | DraftKings (+246) | NO |
-| Baltimore Ravens @ Cincinnati Bengals | 2027-01-01T01:15 | 72.47% | 80.89% | +8.417 | FanDuel (-310) | DraftKings (+264) | NO |
-| Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 78.41% | 71.48% | -6.938 | MyBookie.ag (-420) | FanDuel (+360) | NO |
+| Baltimore Ravens @ Cincinnati Bengals | 2027-01-01T01:15 | 72.47% | 80.65% | +8.178 | FanDuel (-310) | DraftKings (+264) | NO |
+| Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 78.41% | 72.13% | -6.289 | MyBookie.ag (-420) | FanDuel (+360) | NO |
 | Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:00 | 21.39% | 23.77% | +2.384 | FanDuel (+360) | MyBookie.ag (-410) | NO |
 | Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03T18:00 | 34.66% | 35.92% | +1.257 | FanDuel (+180) | DraftKings (-205) | NO |
-| Seattle Seahawks @ Carolina Panthers | 2027-01-03T18:00 | 36.80% | 38.27% | +1.467 | FanDuel (+162) | DraftKings (-192) | NO |
+| Seattle Seahawks @ Carolina Panthers | 2027-01-03T18:00 | 36.80% | 36.92% | +0.123 | FanDuel (+162) | DraftKings (-192) | NO |
 | Minnesota Vikings @ New York Jets | 2027-01-03T18:00 | 36.33% | 34.35% | -1.974 | DraftKings (+168) | FanDuel (-190) | NO |
-| New York Giants @ Dallas Cowboys | 2027-01-03T18:00 | 55.77% | 62.63% | +6.862 | FanDuel (-134) | DraftKings (+122) | NO |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03T18:00 | 45.01% | 46.75% | +1.741 | DraftKings (+115) | FanDuel (-126) | NO |
+| New York Giants @ Dallas Cowboys | 2027-01-03T18:00 | 55.77% | 62.70% | +6.936 | FanDuel (-134) | DraftKings (+122) | NO |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03T18:00 | 45.01% | 45.13% | +0.115 | DraftKings (+115) | FanDuel (-126) | NO |
 | Buffalo Bills @ Miami Dolphins | 2027-01-03T18:00 | 9.98% | 8.71% | -1.267 | FanDuel (+1040) | MyBookie.ag (-1587) | NO |
-| New Orleans Saints @ Atlanta Falcons | 2027-01-03T18:00 | 52.85% | 40.54% | -12.308 | DraftKings (-119) | FanDuel (+106) | NO |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03T18:00 | 68.58% | 67.18% | -1.394 | BetRivers (-250) | FanDuel (+220) | NO |
+| New Orleans Saints @ Atlanta Falcons | 2027-01-03T18:00 | 52.85% | 39.89% | -12.959 | DraftKings (-119) | FanDuel (+106) | NO |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03T18:00 | 68.58% | 67.03% | -1.547 | BetRivers (-250) | FanDuel (+220) | NO |
 | Las Vegas Raiders @ Arizona Cardinals | 2027-01-03T21:05 | 39.67% | 29.33% | -10.348 | FanDuel (+144) | DraftKings (-164) | NO |
-| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03T21:05 | 90.59% | 91.54% | +0.951 | DraftKings (-1520) | FanDuel (+980) | NO |
+| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03T21:05 | 90.59% | 91.57% | +0.982 | DraftKings (-1520) | FanDuel (+980) | NO |
 | Detroit Lions @ Chicago Bears | 2027-01-03T21:25 | 62.49% | 67.42% | +4.929 | DraftKings (-181) | FanDuel (+164) | NO |
-| Denver Broncos @ New England Patriots | 2027-01-04T01:20 | 38.86% | 41.18% | +2.320 | FanDuel (+148) | DraftKings (-171) | NO |
-| Houston Texans @ Green Bay Packers | 2027-01-05T01:15 | 65.53% | 62.88% | -2.644 | DraftKings (-215) | FanDuel (+180) | NO |
+| Denver Broncos @ New England Patriots | 2027-01-04T01:20 | 38.86% | 42.30% | +3.439 | FanDuel (+148) | DraftKings (-171) | NO |
+| Houston Texans @ Green Bay Packers | 2027-01-05T01:15 | 65.53% | 62.70% | -2.824 | DraftKings (-215) | FanDuel (+180) | NO |
 
 ## Outcome validation
 
