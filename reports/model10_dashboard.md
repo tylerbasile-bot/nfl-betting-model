@@ -1,6 +1,6 @@
 # Model 10 — Prospective NFL Market Validation
 
-Updated: `2026-12-30T19:39:34.476180+00:00`
+Updated: `2026-12-31T01:06:10.880371+00:00`
 
 > **NO VERIFIED EDGE — RESEARCH ONLY.** This is a frozen market-derived baseline, not an independently validated predictive betting model.
 
@@ -8,7 +8,7 @@ Updated: `2026-12-30T19:39:34.476180+00:00`
 
 - First-run forecasts created this execution: **0**
 - Total immutable forecast records: **120**
-- Historical odds files scanned: **51**
+- Historical odds files scanned: **52**
 - Rejected malformed odds observations: **0**
 - Forecasts with near-kickoff reference: **47**
 - Forecasts with verified final game results: **103**
@@ -121,21 +121,21 @@ Updated: `2026-12-30T19:39:34.476180+00:00`
 | San Francisco 49ers @ Kansas City Chiefs | 2026-12-27T21:25 | 2026-12-19T23:07 | 43.36% | DraftKings (+124) | FanDuel (-142) | -0.471 | YES | VERIFIED_FINAL |
 | Jacksonville Jaguars @ Dallas Cowboys | 2026-12-28T01:20 | 2026-12-20T05:11 | 37.52% | FanDuel (+172) | DraftKings (-181) | 0.605 | YES | VERIFIED_FINAL |
 | New York Giants @ Detroit Lions | 2026-12-29T01:15 | 2026-12-21T05:49 | 71.83% | FanDuel (-295) | DraftKings (+246) | 1.453 | NO | VERIFIED_FINAL |
-| Baltimore Ravens @ Cincinnati Bengals | 2027-01-01T01:15 | 2026-12-24T17:18 | 72.47% | FanDuel (-310) | DraftKings (+264) | 8.716 | NO | AWAITING_VERIFIED_RESULT |
-| Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 2026-12-24T17:18 | 78.41% | MyBookie.ag (-420) | FanDuel (+360) | -6.049 | NO | AWAITING_VERIFIED_RESULT |
-| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:00 | 2026-12-24T17:18 | 21.39% | FanDuel (+360) | MyBookie.ag (-410) | 2.066 | NO | AWAITING_VERIFIED_RESULT |
-| Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03T18:00 | 2026-12-24T17:18 | 34.66% | FanDuel (+180) | DraftKings (-205) | 1.257 | NO | AWAITING_VERIFIED_RESULT |
+| Baltimore Ravens @ Cincinnati Bengals | 2027-01-01T01:15 | 2026-12-24T17:18 | 72.47% | FanDuel (-310) | DraftKings (+264) | 9.573 | NO | AWAITING_VERIFIED_RESULT |
+| Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 2026-12-24T17:18 | 78.41% | MyBookie.ag (-420) | FanDuel (+360) | -5.839 | NO | AWAITING_VERIFIED_RESULT |
+| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:00 | 2026-12-24T17:18 | 21.39% | FanDuel (+360) | MyBookie.ag (-410) | 1.889 | NO | AWAITING_VERIFIED_RESULT |
+| Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03T18:00 | 2026-12-24T17:18 | 34.66% | FanDuel (+180) | DraftKings (-205) | 1.052 | NO | AWAITING_VERIFIED_RESULT |
 | Seattle Seahawks @ Carolina Panthers | 2027-01-03T18:00 | 2026-12-24T17:18 | 36.80% | FanDuel (+162) | DraftKings (-192) | 0.123 | NO | AWAITING_VERIFIED_RESULT |
 | Minnesota Vikings @ New York Jets | 2027-01-03T18:00 | 2026-12-24T17:18 | 36.33% | DraftKings (+168) | FanDuel (-190) | -1.435 | NO | AWAITING_VERIFIED_RESULT |
-| New York Giants @ Dallas Cowboys | 2027-01-03T18:00 | 2026-12-24T17:18 | 55.77% | FanDuel (-134) | DraftKings (+122) | 2.950 | NO | AWAITING_VERIFIED_RESULT |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03T18:00 | 2026-12-24T17:18 | 45.01% | DraftKings (+115) | FanDuel (-126) | -0.272 | NO | AWAITING_VERIFIED_RESULT |
-| Buffalo Bills @ Miami Dolphins | 2027-01-03T18:00 | 2026-12-24T17:18 | 9.98% | FanDuel (+1040) | MyBookie.ag (-1587) | -0.111 | NO | AWAITING_VERIFIED_RESULT |
-| New Orleans Saints @ Atlanta Falcons | 2027-01-03T18:00 | 2026-12-24T17:18 | 52.85% | DraftKings (-119) | FanDuel (+106) | -9.922 | NO | AWAITING_VERIFIED_RESULT |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03T18:00 | 2026-12-24T17:18 | 68.58% | BetRivers (-250) | FanDuel (+220) | 0.948 | NO | AWAITING_VERIFIED_RESULT |
-| Las Vegas Raiders @ Arizona Cardinals | 2027-01-03T21:05 | 2026-12-24T17:18 | 39.67% | FanDuel (+144) | DraftKings (-164) | -10.204 | NO | AWAITING_VERIFIED_RESULT |
+| New York Giants @ Dallas Cowboys | 2027-01-03T18:00 | 2026-12-24T17:18 | 55.77% | FanDuel (-134) | DraftKings (+122) | 2.385 | NO | AWAITING_VERIFIED_RESULT |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03T18:00 | 2026-12-24T17:18 | 45.01% | DraftKings (+115) | FanDuel (-126) | -0.654 | NO | AWAITING_VERIFIED_RESULT |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03T18:00 | 2026-12-24T17:18 | 9.98% | FanDuel (+1040) | MyBookie.ag (-1587) | -0.920 | NO | AWAITING_VERIFIED_RESULT |
+| New Orleans Saints @ Atlanta Falcons | 2027-01-03T18:00 | 2026-12-24T17:18 | 52.85% | DraftKings (-119) | FanDuel (+106) | -9.055 | NO | AWAITING_VERIFIED_RESULT |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03T18:00 | 2026-12-24T17:18 | 68.58% | BetRivers (-250) | FanDuel (+220) | 1.268 | NO | AWAITING_VERIFIED_RESULT |
+| Las Vegas Raiders @ Arizona Cardinals | 2027-01-03T21:05 | 2026-12-24T17:18 | 39.67% | FanDuel (+144) | DraftKings (-164) | -10.117 | NO | AWAITING_VERIFIED_RESULT |
 | Philadelphia Eagles @ San Francisco 49ers | 2027-01-03T21:05 | 2026-12-24T17:18 | 90.59% | DraftKings (-1520) | FanDuel (+980) | 0.982 | NO | AWAITING_VERIFIED_RESULT |
 | Detroit Lions @ Chicago Bears | 2027-01-03T21:25 | 2026-12-24T17:18 | 62.49% | DraftKings (-181) | FanDuel (+164) | 5.780 | NO | AWAITING_VERIFIED_RESULT |
-| Denver Broncos @ New England Patriots | 2027-01-04T01:20 | 2026-12-24T17:18 | 38.86% | FanDuel (+148) | DraftKings (-171) | 4.030 | NO | AWAITING_VERIFIED_RESULT |
+| Denver Broncos @ New England Patriots | 2027-01-04T01:20 | 2026-12-24T17:18 | 38.86% | FanDuel (+148) | DraftKings (-171) | 3.826 | NO | AWAITING_VERIFIED_RESULT |
 | Houston Texans @ Green Bay Packers | 2027-01-05T01:15 | 2026-12-24T17:18 | 65.53% | DraftKings (-215) | FanDuel (+180) | -3.156 | NO | AWAITING_VERIFIED_RESULT |
 
 ## Future outcome scoring
