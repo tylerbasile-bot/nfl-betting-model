@@ -1,13 +1,13 @@
 # Model 13 — Prospective Cross-Book Pricing Study
 
-Updated: `2026-12-31T17:56:17.795397+00:00`
+Updated: `2026-12-31T23:41:21.392538+00:00`
 
 > **NO VERIFIED +EV. PAPER RESEARCH ONLY.** Differences between sportsbooks are not independent probabilities.
 
 - New frozen candidate observations: **0**
 - Total locked observations: **56**
-- With near-kickoff reference: **24**
-- With same-book near-kickoff price: **24**
+- With near-kickoff reference: **25**
+- With same-book near-kickoff price: **25**
 - With verified finals: **48**
 
 ## Precommitted selection rule
@@ -64,7 +64,7 @@ At least five fresh bookmakers, a snapshot observed within 15 minutes, kickoff a
 | Los Angeles Chargers @ Miami Dolphins | HOME | Bovada (+190) | 35.35% | +2.51% | 34.28% | -0.58% | — | — | VERIFIED_FINAL |
 | Jacksonville Jaguars @ Dallas Cowboys | HOME | FanDuel (+176) | 37.11% | +2.41% | 36.35% | +0.33% | +1.022 pp | +2.831 pp | VERIFIED_FINAL |
 | New York Giants @ Detroit Lions | AWAY | FanDuel (+250) | 29.24% | +2.34% | 28.09% | -1.67% | — | — | VERIFIED_FINAL |
-| Baltimore Ravens @ Cincinnati Bengals | AWAY | FanDuel (+350) | 23.68% | +6.56% | 22.04% | -0.81% | — | — | PENDING |
+| Baltimore Ravens @ Cincinnati Bengals | AWAY | FanDuel (+350) | 23.68% | +6.56% | 22.04% | -0.81% | -6.177 pp | -5.556 pp | PENDING |
 | Kansas City Chiefs @ Los Angeles Chargers | HOME | BetRivers (+360) | 23.81% | +9.52% | 21.76% | +0.12% | — | — | PENDING |
 | Buffalo Bills @ Miami Dolphins | HOME | BetMGM (+1050) | 10.09% | +16.09% | 7.25% | -16.65% | — | — | PENDING |
 | Indianapolis Colts @ Cleveland Browns | AWAY | BetRivers (+235) | 31.49% | +5.48% | 30.32% | +1.58% | — | — | PENDING |
