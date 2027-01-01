@@ -1,16 +1,16 @@
 # Model 9 — NFL Market Intelligence
 
-Generated: `2026-12-31T23:41:21+00:00`
+Generated: `2027-01-01T07:04:49+00:00`
 
 > **Research only — NO VERIFIED EDGE.** Prices and market consensus are not independently validated win probabilities.
 
 ## Pipeline summary
 
-- Odds files read: **52**
+- Odds files read: **53**
 - Pregame games with at least 4 fresh books: **120**
 - Quotes rejected due to malformed fields or prices: **0**
 - Games with an observed quote within 3 hours of kickoff after the initial snapshot: **48**
-- Games with verified results supplied: **103**
+- Games with verified results supplied: **104**
 
 ## Pregame baseline and movement
 
@@ -122,27 +122,27 @@ Generated: `2026-12-31T23:41:21+00:00`
 | New York Giants @ Detroit Lions | 2026-12-29T01:15 | 71.83% | 73.28% | +1.453 | FanDuel (-295) | DraftKings (+246) | NO |
 | Baltimore Ravens @ Cincinnati Bengals | 2027-01-01T01:15 | 72.47% | 82.50% | +10.026 | FanDuel (-310) | DraftKings (+264) | YES |
 | Washington Commanders @ Jacksonville Jaguars | 2027-01-02T21:30 | 78.41% | 72.69% | -5.726 | MyBookie.ag (-420) | FanDuel (+360) | NO |
-| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:00 | 21.39% | 24.00% | +2.609 | FanDuel (+360) | MyBookie.ag (-410) | NO |
-| Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03T18:00 | 34.66% | 35.92% | +1.257 | FanDuel (+180) | DraftKings (-205) | NO |
+| Kansas City Chiefs @ Los Angeles Chargers | 2027-01-03T01:00 | 21.39% | 23.92% | +2.529 | FanDuel (+360) | MyBookie.ag (-410) | NO |
+| Los Angeles Rams @ Tampa Bay Buccaneers | 2027-01-03T18:00 | 34.66% | 35.71% | +1.052 | FanDuel (+180) | DraftKings (-205) | NO |
 | Seattle Seahawks @ Carolina Panthers | 2027-01-03T18:00 | 36.80% | 35.36% | -1.442 | FanDuel (+162) | DraftKings (-192) | NO |
 | Minnesota Vikings @ New York Jets | 2027-01-03T18:00 | 36.33% | 35.71% | -0.611 | DraftKings (+168) | FanDuel (-190) | NO |
 | New York Giants @ Dallas Cowboys | 2027-01-03T18:00 | 55.77% | 58.82% | +3.053 | FanDuel (-134) | DraftKings (+122) | NO |
-| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03T18:00 | 45.01% | 43.04% | -1.974 | DraftKings (+115) | FanDuel (-126) | NO |
-| Buffalo Bills @ Miami Dolphins | 2027-01-03T18:00 | 9.98% | 9.06% | -0.920 | FanDuel (+1040) | MyBookie.ag (-1587) | NO |
+| Pittsburgh Steelers @ Tennessee Titans | 2027-01-03T18:00 | 45.01% | 42.93% | -2.083 | DraftKings (+115) | FanDuel (-126) | NO |
+| Buffalo Bills @ Miami Dolphins | 2027-01-03T18:00 | 9.98% | 9.05% | -0.933 | FanDuel (+1040) | MyBookie.ag (-1587) | NO |
 | New Orleans Saints @ Atlanta Falcons | 2027-01-03T18:00 | 52.85% | 44.93% | -7.916 | DraftKings (-119) | FanDuel (+106) | NO |
-| Indianapolis Colts @ Cleveland Browns | 2027-01-03T18:00 | 68.58% | 71.69% | +3.115 | BetRivers (-250) | FanDuel (+220) | NO |
+| Indianapolis Colts @ Cleveland Browns | 2027-01-03T18:00 | 68.58% | 71.75% | +3.169 | BetRivers (-250) | FanDuel (+220) | NO |
 | Las Vegas Raiders @ Arizona Cardinals | 2027-01-03T21:05 | 39.67% | 32.21% | -7.463 | FanDuel (+144) | DraftKings (-164) | NO |
-| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03T21:05 | 90.59% | 90.79% | +0.203 | DraftKings (-1520) | FanDuel (+980) | NO |
+| Philadelphia Eagles @ San Francisco 49ers | 2027-01-03T21:05 | 90.59% | 91.19% | +0.601 | DraftKings (-1520) | FanDuel (+980) | NO |
 | Detroit Lions @ Chicago Bears | 2027-01-03T21:25 | 62.49% | 68.68% | +6.189 | DraftKings (-181) | FanDuel (+164) | NO |
 | Denver Broncos @ New England Patriots | 2027-01-04T01:20 | 38.86% | 42.89% | +4.030 | FanDuel (+148) | DraftKings (-171) | NO |
 | Houston Texans @ Green Bay Packers | 2027-01-05T01:15 | 65.53% | 62.37% | -3.156 | DraftKings (-215) | FanDuel (+180) | NO |
 
 ## Outcome validation
 
-- Evaluated games: **103**
-- Market baseline Brier score: **0.2036** (lower is better)
-- Market baseline log loss: **0.5922** (lower is better)
-- Market baseline winner accuracy: **68.9%**
+- Evaluated games: **104**
+- Market baseline Brier score: **0.2023** (lower is better)
+- Market baseline log loss: **0.5896** (lower is better)
+- Market baseline winner accuracy: **69.2%**
 
 This is a market baseline, **not** an independently trained predictive model.
 

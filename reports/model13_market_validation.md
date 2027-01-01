@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2026-12-31T23:41:21.704988+00:00`
+Updated: `2027-01-01T07:04:50.906627+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -11,7 +11,7 @@ Updated: `2026-12-31T23:41:21.704988+00:00`
 - With later selected-sportsbook observation: **56**
 - With five-book observation within 3h of kickoff: **25**
 - With selected-sportsbook observation within 3h of kickoff: **25**
-- With independently verified final outcomes: **48**
+- With independently verified final outcomes: **49**
 
 ## Frozen selections and follow-up
 
@@ -65,20 +65,20 @@ Updated: `2026-12-31T23:41:21.704988+00:00`
 | Los Angeles Chargers @ Miami Dolphins | HOME · Bovada | 190 | -1.713 pp | — | — | LOSS |
 | Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +1.022 pp | +1.022 pp | +2.831 pp | LOSS |
 | New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | -2.522 pp | — | — | LOSS |
-| Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -6.177 pp | -6.177 pp | -5.556 pp | PENDING |
-| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +0.190 pp | — | — | PENDING |
-| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -1.034 pp | — | — | PENDING |
-| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | -3.176 pp | — | — | PENDING |
+| Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -6.177 pp | -6.177 pp | -5.556 pp | LOSS |
+| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +0.110 pp | — | — | PENDING |
+| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -1.047 pp | — | — | PENDING |
+| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | -3.231 pp | — | — | PENDING |
 | Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | +1.685 pp | — | — | PENDING |
-| Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | +0.209 pp | — | — | PENDING |
+| Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | -0.189 pp | — | — | PENDING |
 | Denver Broncos @ New England Patriots | HOME · BetRivers | 165 | +2.516 pp | — | — | PENDING |
 | Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | +0.708 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
-- Settled selections: **48**, wins: **9**
-- Flat-one-unit hypothetical profit: **-11.880 units**
-- Flat-one-unit ROI on verified finals only: **-24.75%**
+- Settled selections: **49**, wins: **9**
+- Flat-one-unit hypothetical profit: **-12.880 units**
+- Flat-one-unit ROI on verified finals only: **-26.29%**
 
 ## Audit rules and limitations
 

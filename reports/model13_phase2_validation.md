@@ -1,14 +1,14 @@
 # Model 13 — Phase 2 Prospective Validation
 
-Generated UTC: `2026-12-31T23:41:21.870689+00:00`
+Generated UTC: `2027-01-01T07:04:51.143111+00:00`
 
 > **NO VERIFIED POSITIVE EV. PAPER RESEARCH ONLY.** No bets are placed by this workflow.
 
 ## 1. Sample accrual (no forced picks)
 
 - Frozen prospective selections: **56/100** (planning target, not a sufficient statistical sample guarantee).
-- Independently verified results: **48**.
-- Games with kickoff reached: **48**; games not yet kicked off: **8**.
+- Independently verified results: **49**.
+- Games with kickoff reached: **49**; games not yet kicked off: **7**.
 - The target is an observation milestone; do not adjust selection criteria to meet it.
 
 ## 2. Market validation coverage
@@ -17,7 +17,7 @@ Generated UTC: `2026-12-31T23:41:21.870689+00:00`
 - Later selected-book quotes: **56/56**.
 - Near-kickoff (<=3h) five-book references: **25/56**.
 - Near-kickoff selected-book quotes: **25/56**.
-- Matured games missing a near-kickoff market quote: **24/48**.
+- Matured games missing a near-kickoff market quote: **24/49**.
 - Observed near-kickoff market shift mean: **-0.584 percentage points** (n=25).
 - Observed same-book near-kickoff implied-price shift mean: **+1.189 percentage points** (n=25).
 - These measures are market-price movement proxies, **not** certified closing-line value.
@@ -39,16 +39,16 @@ personal financial data, or identifying screenshots in the repository.
 
 ## 4. Probability calibration, selected-side reference only
 
-- Mean predicted selected-side win probability (other-book no-vig median): **25.16%**.
-- Actual selected-side win rate: **18.75%**.
-- Selected-side Brier score: **0.15090**.
-- Selected-side log loss: **0.47577**.
-- Calibration gap (actual minus reference mean): **-6.41%**.
+- Mean predicted selected-side win probability (other-book no-vig median): **25.13%**.
+- Actual selected-side win rate: **18.37%**.
+- Selected-side Brier score: **0.14897**.
+- Selected-side log loss: **0.47157**.
+- Calibration gap (actual minus reference mean): **-6.76%**.
 
 | Probability bin | Count | Mean predicted | Observed win rate |
 |---|---:|---:|---:|
 | 0%–20% | 16 | 15.5% | 12.5% |
-| 20%–40% | 29 | 28.8% | 17.2% |
+| 20%–40% | 30 | 28.6% | 16.7% |
 | 40%–60% | 3 | 41.5% | 66.7% |
 
 ### Interpretation requirements
@@ -62,7 +62,7 @@ personal financial data, or identifying screenshots in the repository.
 ## 5. Data-quality / pending work
 
 - Candidates with audit warnings: **0**.
-- Candidates awaiting verified finals: **8**.
+- Candidates awaiting verified finals: **7**.
 - Candidates missing near-kickoff market observations: **31**.
 - Candidates without independent execution confirmation: **56**.
 
