@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2027-01-01T07:04:50.906627+00:00`
+Updated: `2027-01-01T16:46:08.816348+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -72,7 +72,7 @@ Updated: `2027-01-01T07:04:50.906627+00:00`
 | Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | +1.685 pp | — | — | PENDING |
 | Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | -0.189 pp | — | — | PENDING |
 | Denver Broncos @ New England Patriots | HOME · BetRivers | 165 | +2.516 pp | — | — | PENDING |
-| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | +0.708 pp | — | — | PENDING |
+| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | +0.523 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
