@@ -1,6 +1,6 @@
 # Model 13 — Prospective Market Validation
 
-Updated: `2027-01-01T16:46:08.816348+00:00`
+Updated: `2027-01-01T23:47:48.658232+00:00`
 
 > **PAPER RESEARCH ONLY. NO VERIFIED +EV.** Captured prices may not have been executable.
 
@@ -66,13 +66,13 @@ Updated: `2027-01-01T16:46:08.816348+00:00`
 | Jacksonville Jaguars @ Dallas Cowboys | HOME · FanDuel | 176 | +1.022 pp | +1.022 pp | +2.831 pp | LOSS |
 | New York Giants @ Detroit Lions | AWAY · FanDuel | 250 | -2.522 pp | — | — | LOSS |
 | Baltimore Ravens @ Cincinnati Bengals | AWAY · FanDuel | 350 | -6.177 pp | -6.177 pp | -5.556 pp | LOSS |
-| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +0.110 pp | — | — | PENDING |
-| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -1.047 pp | — | — | PENDING |
-| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | -3.231 pp | — | — | PENDING |
+| Kansas City Chiefs @ Los Angeles Chargers | HOME · BetRivers | 360 | +0.287 pp | — | — | PENDING |
+| Buffalo Bills @ Miami Dolphins | HOME · BetMGM | 1050 | -0.224 pp | — | — | PENDING |
+| Indianapolis Colts @ Cleveland Browns | AWAY · BetRivers | 235 | -2.931 pp | — | — | PENDING |
 | Las Vegas Raiders @ Arizona Cardinals | HOME · FanDuel | 240 | +1.685 pp | — | — | PENDING |
-| Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | -0.189 pp | — | — | PENDING |
+| Philadelphia Eagles @ San Francisco 49ers | AWAY · BetMGM | 1100 | -0.539 pp | — | — | PENDING |
 | Denver Broncos @ New England Patriots | HOME · BetRivers | 165 | +2.516 pp | — | — | PENDING |
-| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | +0.523 pp | — | — | PENDING |
+| Houston Texans @ Green Bay Packers | AWAY · BetRivers | 180 | +0.708 pp | — | — | PENDING |
 
 ## Descriptive paper outcomes
 
